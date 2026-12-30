@@ -49,14 +49,6 @@
       "color": "from-pink-100 to-rose-50"
     },
     {
-      "id": "cmsw0nkl600041gjrkb3v2u91",
-      "cityCode": "guira-de-melena",
-      "name": "AmoRe Dulcería",
-      "description": "",
-      "image": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/60/5e/605eb34956ae171533dd028130fb79d8ff36afa25979c98e92ab30760a814a66/card.webp?v=1798212020451",
-      "color": "from-pink-100 to-rose-50"
-    },
-    {
       "id": "cmux5fiac006h20lmhod1r1uw",
       "cityCode": "guira-de-melena",
       "name": "Atlántica ",
@@ -117,7 +109,7 @@
       "cityCode": "guira-de-melena",
       "name": "Cronos",
       "description": "",
-      "image": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/19/67/196728101d7542c13497a85d55d5906696a718f45f1f1fe6e63842284187752e/card.webp?v=1798130855302",
+      "image": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/19/67/196728101d7542c13497a85d55d5906696a718f45f1f1fe6e63842284187752e/card.webp?v=1798649470811",
       "color": "from-yellow-100 to-amber-50"
     },
     {
@@ -615,18 +607,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc0srta001818uhi8z65byq",
-      "businessId": "cmvc0sfko000018uh6izascg8",
-      "businessName": "Variedades en Vivanco",
-      "category": "Comidas",
-      "name": "Aceite 900 ml",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 3.57,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbujk6t0010kcuhehq4jcyz",
       "businessId": "cmvbuj8jm0000kcuh16pb2y6b",
       "businessName": "Mercado Los Primos",
@@ -636,6 +616,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 4.14,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc0srta001818uhi8z65byq",
+      "businessId": "cmvc0sfko000018uh6izascg8",
+      "businessName": "Variedades en Vivanco",
+      "category": "Comidas",
+      "name": "Aceite 900 ml",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 3.57,
       "stockStatus": "disponible"
     },
     {
@@ -743,6 +735,19 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmyahuiyp0a7o10o5zzqhu64q",
+      "businessId": "cmsw0l3f600031gjrewm3turo",
+      "businessName": "El Mercadito",
+      "category": "Comidas",
+      "name": "Aceituna ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/f5/eb/f5eb91025a96d2674dcc7594290a06e4f3c71061b012271cea5f89e9222b8dd2/card.webp?v=1798656849025",
+      "price": 2.14,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvh3b26z03nl20q6pp0edsun",
       "businessId": "cmvh36kp403mq20q6lefppkqs",
       "businessName": "Mercado Fergo",
@@ -753,6 +758,24 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/95/53/9553f615aed0dd5a7ddeb9b3580f55af4918cdaf13974328f4790837375b7d06/card.webp?v=1797365681045",
       "price": 1.57,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjrlem00xi3ouh5ddcx5nk",
+      "businessId": "cmsw26idv000v1gjrf66xea8h",
+      "businessName": "Las Palmitas",
+      "category": "Comidas",
+      "name": "Aceitunas",
+      "shortDescription": "Aceitunas.",
+      "longDescription": "Aceitunas.",
+      "image": "🛍️",
+      "price": 2.14,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.29
+        }
+      ],
       "stockStatus": "disponible"
     },
     {
@@ -789,24 +812,6 @@
           "id": "cmy6o61rv026j10o57hqy0ptz",
           "name": "Termopack y jaba",
           "price": 0.39
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjrlem00xi3ouh5ddcx5nk",
-      "businessId": "cmsw26idv000v1gjrf66xea8h",
-      "businessName": "Las Palmitas",
-      "category": "Comidas",
-      "name": "Aceitunas",
-      "shortDescription": "Aceitunas.",
-      "longDescription": "Aceitunas.",
-      "image": "🛍️",
-      "price": 2.14,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.29
         }
       ],
       "stockStatus": "disponible"
@@ -990,6 +995,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmufjlijn00a43ouhxheazbrx",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
+      "category": "Bebidas",
+      "name": "Agua Natural",
+      "shortDescription": "Se vende por unidad.",
+      "longDescription": "Se vende por unidad.",
+      "image": "🛍️",
+      "price": 0.36,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmufjmb5b00f13ouhktxigcb6",
       "businessId": "cmsw1frzv000h1gjre7l07ygd",
       "businessName": "La Marina",
@@ -1011,18 +1028,6 @@
       "longDescription": "Líquidos",
       "image": "🛍️",
       "price": 0.64,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjlijn00a43ouhxheazbrx",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
-      "category": "Bebidas",
-      "name": "Agua Natural",
-      "shortDescription": "Se vende por unidad.",
-      "longDescription": "Se vende por unidad.",
-      "image": "🛍️",
-      "price": 0.36,
       "stockStatus": "disponible"
     },
     {
@@ -1113,18 +1118,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvtjr5pz000q9guhrhmpijos",
-      "businessId": "cmvtjqp8700009guhfv71x8mh",
-      "businessName": "Yoan Carlos Agro",
-      "category": "Comidas",
-      "name": "Ají pimiento",
-      "shortDescription": "Precio por libra.",
-      "longDescription": "Precio por libra.",
-      "image": "🛍️",
-      "price": 1.71,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc0si6x000818uh1fzsqi0q",
       "businessId": "cmvc0sfko000018uh6izascg8",
       "businessName": "Variedades en Vivanco",
@@ -1134,6 +1127,18 @@
       "longDescription": "Precio por libra.",
       "image": "🛍️",
       "price": 1.43,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvtjr5pz000q9guhrhmpijos",
+      "businessId": "cmvtjqp8700009guhfv71x8mh",
+      "businessName": "Yoan Carlos Agro",
+      "category": "Comidas",
+      "name": "Ají pimiento",
+      "shortDescription": "Precio por libra.",
+      "longDescription": "Precio por libra.",
+      "image": "🛍️",
+      "price": 1.71,
       "stockStatus": "disponible"
     },
     {
@@ -1150,18 +1155,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufju5gp018g3ouhx4dbkpu2",
-      "businessId": "cmsw1ar39000g1gjrihyzo3r1",
-      "businessName": "Agro Los Prietos",
-      "category": "Comidas",
-      "name": "Ajo (cabeza)",
-      "shortDescription": "Ajo fresco, se vende por cabeza.",
-      "longDescription": "Ajo fresco, se vende por cabeza.",
-      "image": "🛍️",
-      "price": 0.06,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc08ns4000c3ouhulzu8fp0",
       "businessId": "cmvc08kln00003ouhenv0j1ml",
       "businessName": "Mercado Garaje Verde",
@@ -1171,6 +1164,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 0.09,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufju5gp018g3ouhx4dbkpu2",
+      "businessId": "cmsw1ar39000g1gjrihyzo3r1",
+      "businessName": "Agro Los Prietos",
+      "category": "Comidas",
+      "name": "Ajo (cabeza)",
+      "shortDescription": "Ajo fresco, se vende por cabeza.",
+      "longDescription": "Ajo fresco, se vende por cabeza.",
+      "image": "🛍️",
+      "price": 0.06,
       "stockStatus": "disponible"
     },
     {
@@ -1274,18 +1279,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmwusk3tw097523nfl5owxln5",
-      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
-      "businessName": "Carniceria el Yompy",
-      "category": "Comidas",
-      "name": "Alitas de pollo",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 3.57,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxklf5t702sw1jrg2a3mojs2",
       "businessId": "cmxklcj2102sa1jrgt5jkk682",
       "businessName": "Mercado Day",
@@ -1307,6 +1300,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 3.14,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmwusk3tw097523nfl5owxln5",
+      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
+      "businessName": "Carniceria el Yompy",
+      "category": "Comidas",
+      "name": "Alitas de pollo",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 3.57,
       "stockStatus": "disponible"
     },
     {
@@ -1764,24 +1769,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbtmvru0018fkuhk2zs1w59",
-      "businessId": "cmvbtlyt80000fkuhqfpj426m",
-      "businessName": "Martinica",
-      "category": "Comidas",
-      "name": "Arroz blanco",
-      "shortDescription": "Arroz",
-      "longDescription": "Arroz",
-      "image": "🛍️",
-      "price": 0.57,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.36
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmw6imb3e001i48uhyykkpu5z",
       "businessId": "cmw6ilpy6000048uhn59sfbie",
       "businessName": "K'Rico",
@@ -1796,6 +1783,24 @@
           "id": "cmy6o61rv026j10o57hqy0ptz",
           "name": "Termopack y jaba",
           "price": 0.39
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc0140u000mxcuh46qeqjm9",
+      "businessId": "cmvc00xr40000xcuh2mnuls50",
+      "businessName": "Piedra y Carbón",
+      "category": "Comidas",
+      "name": "Arroz blanco",
+      "shortDescription": "Guarniciones",
+      "longDescription": "Guarniciones",
+      "image": "🛍️",
+      "price": 0.71,
+      "packaging": [
+        {
+          "name": "Contenedor",
+          "price": 0.43
         }
       ],
       "stockStatus": "disponible"
@@ -1820,19 +1825,19 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc0140u000mxcuh46qeqjm9",
-      "businessId": "cmvc00xr40000xcuh2mnuls50",
-      "businessName": "Piedra y Carbón",
+      "id": "cmvbtmvru0018fkuhk2zs1w59",
+      "businessId": "cmvbtlyt80000fkuhqfpj426m",
+      "businessName": "Martinica",
       "category": "Comidas",
       "name": "Arroz blanco",
-      "shortDescription": "Guarniciones",
-      "longDescription": "Guarniciones",
+      "shortDescription": "Arroz",
+      "longDescription": "Arroz",
       "image": "🛍️",
-      "price": 0.71,
+      "price": 0.57,
       "packaging": [
         {
-          "name": "Contenedor",
-          "price": 0.43
+          "name": "Termopack",
+          "price": 0.36
         }
       ],
       "stockStatus": "disponible"
@@ -2008,43 +2013,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmwqw62jx00jq23nf6hc1shyt",
-      "businessId": "cmvwhztaj0000mwuhp3v9547v",
-      "businessName": "Rico Sazón",
-      "category": "Comidas",
-      "name": "Arroz frito",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 3.43,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.29
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmu7rbl1o002hdkuhzha4nffy",
-      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
-      "businessName": "Bar Restaurante DLM",
-      "category": "Comidas",
-      "name": "Arroz frito",
-      "shortDescription": "Pastas & arroz · Clásicos",
-      "longDescription": "Pastas & arroz · Clásicos",
-      "image": "🛍️",
-      "price": 3.43,
-      "packaging": [
-        {
-          "id": "cmy4itgqn04td0jnwib5xk1dm",
-          "name": "Termopack",
-          "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbtmxs3001cfkuhb7o0c1tj",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -2082,6 +2050,43 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmu7rbl1o002hdkuhzha4nffy",
+      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
+      "businessName": "Bar Restaurante DLM",
+      "category": "Comidas",
+      "name": "Arroz frito",
+      "shortDescription": "Pastas & arroz · Clásicos",
+      "longDescription": "Pastas & arroz · Clásicos",
+      "image": "🛍️",
+      "price": 3.43,
+      "packaging": [
+        {
+          "id": "cmy4itgqn04td0jnwib5xk1dm",
+          "name": "Termopack",
+          "price": 0.43
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmwqw62jx00jq23nf6hc1shyt",
+      "businessId": "cmvwhztaj0000mwuhp3v9547v",
+      "businessName": "Rico Sazón",
+      "category": "Comidas",
+      "name": "Arroz frito",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 3.43,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.29
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvbzwcb4003ub8uhjpq7y3sl",
       "businessId": "cmvbzv7q60000b8uh0s585zb6",
       "businessName": "Los Arcos Viejos",
@@ -2113,25 +2118,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmv5mj6if02tz1ylwla168l02",
-      "businessId": "cmtj1406y000i1gczoluux21s",
-      "businessName": "El Monito",
-      "category": "Comidas",
-      "name": "Arroz frito ",
-      "shortDescription": "Arroz frito ",
-      "longDescription": "Arroz frito ",
-      "image": "🛍️",
-      "price": 2.86,
-      "packaging": [
-        {
-          "id": "cmy8tnur206ft10o53qrr8rg6",
-          "name": "Termopack",
-          "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxs56jyk06mg1in2joys73xh",
       "businessId": "cmxs3tyll06ez1in28auh1wxz",
       "businessName": "Restaurante La Húngara ",
@@ -2145,6 +2131,25 @@
         {
           "id": "cmy8ssmej06d410o5nbmhp7vu",
           "name": "Termopac",
+          "price": 0.43
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmv5mj6if02tz1ylwla168l02",
+      "businessId": "cmtj1406y000i1gczoluux21s",
+      "businessName": "El Monito",
+      "category": "Comidas",
+      "name": "Arroz frito ",
+      "shortDescription": "Arroz frito ",
+      "longDescription": "Arroz frito ",
+      "image": "🛍️",
+      "price": 2.86,
+      "packaging": [
+        {
+          "id": "cmy8tnur206ft10o53qrr8rg6",
+          "name": "Termopack",
           "price": 0.43
         }
       ],
@@ -2213,25 +2218,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmu7rbifr002edkuhq587durn",
-      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
-      "businessName": "Bar Restaurante DLM",
-      "category": "Comidas",
-      "name": "Arroz moro",
-      "shortDescription": "Pastas & arroz · Clásicos",
-      "longDescription": "Pastas & arroz · Clásicos",
-      "image": "🛍️",
-      "price": 1.14,
-      "packaging": [
-        {
-          "id": "cmy4itgqn04td0jnwib5xk1dm",
-          "name": "Termopack",
-          "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmw6imbsc001k48uhqj9pco7i",
       "businessId": "cmw6ilpy6000048uhn59sfbie",
       "businessName": "K'Rico",
@@ -2269,15 +2255,22 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbzwbsg003sb8uhz9qb08er",
-      "businessId": "cmvbzv7q60000b8uh0s585zb6",
-      "businessName": "Los Arcos Viejos",
+      "id": "cmu7rbifr002edkuhq587durn",
+      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
+      "businessName": "Bar Restaurante DLM",
       "category": "Comidas",
-      "name": "Arroz Moro",
-      "shortDescription": "Guarniciones",
-      "longDescription": "Guarniciones",
+      "name": "Arroz moro",
+      "shortDescription": "Pastas & arroz · Clásicos",
+      "longDescription": "Pastas & arroz · Clásicos",
       "image": "🛍️",
-      "price": 1,
+      "price": 1.14,
+      "packaging": [
+        {
+          "id": "cmy4itgqn04td0jnwib5xk1dm",
+          "name": "Termopack",
+          "price": 0.43
+        }
+      ],
       "stockStatus": "disponible"
     },
     {
@@ -2297,6 +2290,18 @@
           "price": 0.29
         }
       ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvbzwbsg003sb8uhz9qb08er",
+      "businessId": "cmvbzv7q60000b8uh0s585zb6",
+      "businessName": "Los Arcos Viejos",
+      "category": "Comidas",
+      "name": "Arroz Moro",
+      "shortDescription": "Guarniciones",
+      "longDescription": "Guarniciones",
+      "image": "🛍️",
+      "price": 1,
       "stockStatus": "disponible"
     },
     {
@@ -2484,24 +2489,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc015cq000qxcuh7l4hrnjc",
-      "businessId": "cmvc00xr40000xcuh2mnuls50",
-      "businessName": "Piedra y Carbón",
-      "category": "Comidas",
-      "name": "Arroz pilaf",
-      "shortDescription": "Guarniciones",
-      "longDescription": "Guarniciones",
-      "image": "🛍️",
-      "price": 1.07,
-      "packaging": [
-        {
-          "name": "Contenedor",
-          "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmw6imdlv001q48uhzfa7rp6o",
       "businessId": "cmw6ilpy6000048uhn59sfbie",
       "businessName": "K'Rico",
@@ -2516,6 +2503,24 @@
           "id": "cmy6o61rv026j10o57hqy0ptz",
           "name": "Termopack y jaba",
           "price": 0.39
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc015cq000qxcuh7l4hrnjc",
+      "businessId": "cmvc00xr40000xcuh2mnuls50",
+      "businessName": "Piedra y Carbón",
+      "category": "Comidas",
+      "name": "Arroz pilaf",
+      "shortDescription": "Guarniciones",
+      "longDescription": "Guarniciones",
+      "image": "🛍️",
+      "price": 1.07,
+      "packaging": [
+        {
+          "name": "Contenedor",
+          "price": 0.43
         }
       ],
       "stockStatus": "disponible"
@@ -3001,18 +3006,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbzvm6h001ib8uh3fsjxdsu",
-      "businessId": "cmvbzv7q60000b8uh0s585zb6",
-      "businessName": "Los Arcos Viejos",
-      "category": "Comidas",
-      "name": "Batido de Helado",
-      "shortDescription": "Helados",
-      "longDescription": "Helados",
-      "image": "🛍️",
-      "price": 2.86,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufk1yz401p13ouhw3xrxny6",
       "businessId": "cmtlzmags000i1gfdf8ybrfj4",
       "businessName": "Ella y Yo",
@@ -3056,6 +3049,18 @@
           "price": 0.29
         }
       ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvbzvm6h001ib8uh3fsjxdsu",
+      "businessId": "cmvbzv7q60000b8uh0s585zb6",
+      "businessName": "Los Arcos Viejos",
+      "category": "Comidas",
+      "name": "Batido de Helado",
+      "shortDescription": "Helados",
+      "longDescription": "Helados",
+      "image": "🛍️",
+      "price": 2.86,
       "stockStatus": "disponible"
     },
     {
@@ -3715,13 +3720,13 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmu7tmxzg0007bouh5wdniirp",
+      "id": "cmu7tn33k000lbouhsfmfebsi",
       "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
       "businessName": "Bar Restaurante DLM",
       "category": "Comidas",
       "name": "Bistec grillé 230g",
-      "shortDescription": "Pollo · Fuertes",
-      "longDescription": "Pollo · Fuertes",
+      "shortDescription": "Cerdo · Parrilla",
+      "longDescription": "Cerdo · Parrilla",
       "image": "🛍️",
       "price": 4.5,
       "packaging": [
@@ -3734,13 +3739,13 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmu7tn33k000lbouhsfmfebsi",
+      "id": "cmu7tmxzg0007bouh5wdniirp",
       "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
       "businessName": "Bar Restaurante DLM",
       "category": "Comidas",
       "name": "Bistec grillé 230g",
-      "shortDescription": "Cerdo · Parrilla",
-      "longDescription": "Cerdo · Parrilla",
+      "shortDescription": "Pollo · Fuertes",
+      "longDescription": "Pollo · Fuertes",
       "image": "🛍️",
       "price": 4.5,
       "packaging": [
@@ -4169,32 +4174,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjqi5o00qs3ouhvzdny0z3",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Regalos",
-      "name": "Bolsa de Merenguitos x15",
-      "shortDescription": "Merenguitos crujientes y ligeros. La bolsa trae 15 unidades.",
-      "longDescription": "Merenguitos crujientes y ligeros. La bolsa trae 15 unidades.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/52/dc/52dcb0924b4bf45ef3c811a77ba21bdc1282e667747b6ccf5b52de49d7876f38/card.webp?v=1797959743477",
-      "price": 3.21,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjqra000rc3ouhyxgqtijo",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Panadería",
-      "name": "Bolsa de Pan de Bocadito x 20",
-      "shortDescription": "Bolsa de 20 panes de bocadito artesanales.",
-      "longDescription": "Bolsa de 20 panes de bocadito artesanales.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/bd/29/bd297177dc9d3a74c2b837fdc4a6a7c850c1411b8d0ca176a0b6506ddc14af58/card.webp?v=1798467102821",
-      "price": 1.43,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxkqepfj03a41jrg8g54f5s1",
       "businessId": "cmsw0l3f600031gjrewm3turo",
       "businessName": "El Mercadito",
@@ -4206,19 +4185,6 @@
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/93/f5/93f57ab819ebd2bbc580c6a02250cfd6fcd6f8fdb3cb9b2235b76bfcfb455f58/card.webp?v=1798381307193",
       "price": 1.86,
       "stockStatus": "pocas"
-    },
-    {
-      "id": "cmufjqrn800rd3ouhzcow32qv",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Panadería",
-      "name": "Bolsa de Pan perro x 15",
-      "shortDescription": "Bolsa de 15 panes de perro artesanales.",
-      "longDescription": "Bolsa de 15 panes de perro artesanales.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/f3/27/f327f375d2839c508f4b4dc5549ba1c1053ce0698ef9488b6ec6553774775b27/card.webp?v=1798293991945",
-      "price": 1.43,
-      "stockStatus": "disponible"
     },
     {
       "id": "cmvbzq9ra0003mouh8jld7fm9",
@@ -4325,18 +4291,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvtjr294000k9guhxsys5ihk",
-      "businessId": "cmvtjqp8700009guhfv71x8mh",
-      "businessName": "Yoan Carlos Agro",
-      "category": "Comidas",
-      "name": "Boniato",
-      "shortDescription": "Precio por libra.",
-      "longDescription": "Precio por libra.",
-      "image": "🛍️",
-      "price": 0.21,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc0smef000m18uhcveq8hxh",
       "businessId": "cmvc0sfko000018uh6izascg8",
       "businessName": "Variedades en Vivanco",
@@ -4346,6 +4300,18 @@
       "longDescription": "Precio por libra.",
       "image": "🛍️",
       "price": 0.14,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvtjr294000k9guhxsys5ihk",
+      "businessId": "cmvtjqp8700009guhfv71x8mh",
+      "businessName": "Yoan Carlos Agro",
+      "category": "Comidas",
+      "name": "Boniato",
+      "shortDescription": "Precio por libra.",
+      "longDescription": "Precio por libra.",
+      "image": "🛍️",
+      "price": 0.21,
       "stockStatus": "disponible"
     },
     {
@@ -4510,19 +4476,6 @@
       "longDescription": "Brochetas de cerdo rellenas de queso, asadas a las brasas. Se venden por unidad.",
       "image": "🛍️",
       "price": 1.57,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmy8vapuf06jm10o57xptw7pi",
-      "businessId": "cmsw2ip0r001d1gjrlt0ekpya",
-      "businessName": "Frappio",
-      "category": "Regalos",
-      "name": "Brownie",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/1e/c2/1ec2a1e379bc662354f924eed35c82eac22a874fcdd4b814a87663f50ca1e178/card.webp?v=1798558507095",
-      "price": 0.5,
       "stockStatus": "disponible"
     },
     {
@@ -4826,58 +4779,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjqtu000rh3ouh5ch9o9rd",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Panadería",
-      "name": "Caja de MiniCake 3 Leches y Tartaletas",
-      "shortDescription": "El cake se puede hacer del color que desea el cliente",
-      "longDescription": "El cake se puede hacer del color que desea el cliente",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/97/4a/974a0163e2cd42016ea4a563ac9c8860cad1e9367be9ff31362cf35c8e11ee7e/card.webp?v=1794186965054",
-      "price": 11.43,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjqcwv00qj3ouhooh6o2fu",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Regalos",
-      "name": "Caja de Rosquitas x12",
-      "shortDescription": "Rosquitas caseras, crujientes y esponjosas. La caja trae 12unidades.",
-      "longDescription": "Rosquitas caseras, crujientes y esponjosas. La caja trae 12unidades.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/1b/9b/1b9baa8c8f48ddfa34b107abb7e61e82335d00e60e9f79cc0cbfb61c31c944d2/card.webp?v=1798561187005",
-      "price": 3.29,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjqiha00qv3ouhtblt64sh",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Regalos",
-      "name": "Caja de Tartaletas x8",
-      "shortDescription": "Tartaletas artesanales. La caja trae 8unidades.",
-      "longDescription": "Tartaletas artesanales. La caja trae 8unidades.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/df/86/df86b46c1fc5c149231310b6f4a2a83a2d4077f691ae5bc4be682a128199d8b2/card.webp?v=1797442103804",
-      "price": 3.57,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjqcx500ql3ouh7x4w11j2",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Regalos",
-      "name": "Caja de Torticas x15",
-      "shortDescription": "Deliciosas torticas caseras. La caja trae 15 unidades.",
-      "longDescription": "Deliciosas torticas caseras. La caja trae 15 unidades.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/6b/52/6b5263e8cbd7ca339a9d519bb7b32083fdf641a1b26ad95573ad858e7f5fde93/card.webp?v=1798561204481",
-      "price": 3.29,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmw87n47101gn1zqvf5rifco1",
       "businessId": "cmutys3wj017i20oq7y2ddbjc",
       "businessName": "Doña Fela",
@@ -4903,29 +4804,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjqp0600r53ouhnsm18xv1",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
+      "id": "cmxvv86480d711in25bootnbx",
+      "businessId": "cmsxgz5ci000b1ge092q7kzze",
+      "businessName": "La Nevada",
       "category": "Regalos",
-      "name": "Cake 3 Leches",
-      "shortDescription": "Los cakes siempre los deben pedir un tiempo antes en el horario de 8 am a 3 de la tarde.",
-      "longDescription": "Los cakes siempre los deben pedir un tiempo antes en el horario de 8 am a 3 de la tarde.",
+      "name": "Cake 3 leches ",
+      "shortDescription": "",
+      "longDescription": "",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/a0/a0/a0a0d38958e08be318ca1101f39742acb86b4e33d38b41363d1277367fb1d5b1/card.webp?v=1798293952352",
-      "price": 13.57,
-      "addons": [
-        {
-          "name": "Relleno de Nutella",
-          "price": 10
-        }
-      ],
-      "packaging": [
-        {
-          "id": "cmy3g8b1703an0jnw2vhjq22r",
-          "name": "Caja",
-          "price": 1.43
-        }
-      ],
+      "price": 10.71,
       "stockStatus": "disponible"
     },
     {
@@ -4984,30 +4871,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjqp9j00r73ouho0hk2z5r",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Regalos",
-      "name": "Cake de Almíbar ",
-      "shortDescription": "Los cakes siempre los deben pedir un tiempo antes en el horario de 8 am a 3 de la tarde.",
-      "longDescription": "Los cakes siempre los deben pedir un tiempo antes en el horario de 8 am a 3 de la tarde.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/14/7a/147a4c2bbcd62d5afa585e99e9cbe6c24e4c645a724df43f351621c5bb96937f/card.webp?v=1798293968845",
-      "price": 12.14,
-      "options": [
-        "Nutella",
-        "Dulce de leche"
-      ],
-      "packaging": [
-        {
-          "id": "cmy3g8b1703an0jnw2vhjq22r",
-          "name": "Caja",
-          "price": 1.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvi7pcqu01971gpnppa78rgz",
       "businessId": "cmvbzgp790000h0uh20gxdo2n",
       "businessName": "Coppelia San Antonio",
@@ -5018,6 +4881,19 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/80/1c/801cf45c79e97ea0f1c5d234f92071a99b97a826da59c416cacfeb744c6eb1a4/card.webp?v=1792780267622",
       "price": 6.43,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjucov019k3ouh57uauesh",
+      "businessId": "cmsxgz5ci000b1ge092q7kzze",
+      "businessName": "La Nevada",
+      "category": "Regalos",
+      "name": "Cake de Leche Condensada",
+      "shortDescription": "Cake de leche condensada artesanal de La Nevada.",
+      "longDescription": "Cake de leche condensada artesanal de La Nevada.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/0d/cd/0dcd60a4700e7eff0dfeaed2b654376e42ac86e6480da95f3489f1cd5b1ce4c9/card.webp?v=1798654395365",
+      "price": 9.29,
       "stockStatus": "disponible"
     },
     {
@@ -5045,6 +4921,32 @@
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/01/c4/01c4de0ee44490a86783e8148171a927d4587fa33d1e89039fdc66cd76848973/card.webp?v=1793891039267",
       "price": 11.43,
       "stockStatus": "pocas"
+    },
+    {
+      "id": "cmufju8xa019b3ouhbfzxe5i3",
+      "businessId": "cmsxgz5ci000b1ge092q7kzze",
+      "businessName": "La Nevada",
+      "category": "Regalos",
+      "name": "Cake Especial de Crema Blanca de Galleta",
+      "shortDescription": "Cake especial de crema blanca de galleta, artesanal de La Nevada.",
+      "longDescription": "Cake especial de crema blanca de galleta, artesanal de La Nevada.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/ea/ba/eaba870c232a0481b96d571b84c94a0fb0912dcd8689729a72ec781b45d4f6ae/card.webp?v=1798654401333",
+      "price": 10.29,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjuuzn01b03ouh4ouhgrfo",
+      "businessId": "cmsxgz5ci000b1ge092q7kzze",
+      "businessName": "La Nevada",
+      "category": "Regalos",
+      "name": "Cake Personalizado con Termos",
+      "shortDescription": "Cake personalizado con termos, artesanal de La Nevada.",
+      "longDescription": "Cake personalizado con termos, artesanal de La Nevada.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/15/bd/15bdb2513103c20e9002c54a9413bc1560af20b8651f54b35c8f8bcc5c13c4be/card.webp?v=1798654393039",
+      "price": 12.14,
+      "stockStatus": "disponible"
     },
     {
       "id": "cmvtjrbrv000y9guhx1cpcddm",
@@ -5229,6 +5131,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvbzw9io003kb8uhy87qch4y",
+      "businessId": "cmvbzv7q60000b8uh0s585zb6",
+      "businessName": "Los Arcos Viejos",
+      "category": "Comidas",
+      "name": "Camarón al Ajillo",
+      "shortDescription": "Pescados y Mariscos",
+      "longDescription": "Pescados y Mariscos",
+      "image": "🛍️",
+      "price": 9.29,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmufjrnzk00yj3ouh5ah50x3j",
       "businessId": "cmsw26idv000v1gjrf66xea8h",
       "businessName": "Las Palmitas",
@@ -5245,18 +5159,6 @@
           "price": 4.29
         }
       ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvbzw9io003kb8uhy87qch4y",
-      "businessId": "cmvbzv7q60000b8uh0s585zb6",
-      "businessName": "Los Arcos Viejos",
-      "category": "Comidas",
-      "name": "Camarón al Ajillo",
-      "shortDescription": "Pescados y Mariscos",
-      "longDescription": "Pescados y Mariscos",
-      "image": "🛍️",
-      "price": 9.29,
       "stockStatus": "disponible"
     },
     {
@@ -5939,9 +5841,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjlhqq009x3ouha1nmp052",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
+      "id": "cmufjmaj000et3ouh4fsxhdg8",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
       "category": "Bebidas",
       "name": "Cerv. Becks",
       "shortDescription": "Se vende por unidad.",
@@ -5951,9 +5853,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjmaj000et3ouh4fsxhdg8",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
+      "id": "cmufjlhqq009x3ouha1nmp052",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
       "category": "Bebidas",
       "name": "Cerv. Becks",
       "shortDescription": "Se vende por unidad.",
@@ -6144,15 +6046,16 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmwruytiu01xv23nfvwxdb8dx",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
-      "category": "Comidas",
+      "id": "cmvhc0z5604o220q6zzkoucci",
+      "businessId": "cmvh36kp403mq20q6lefppkqs",
+      "businessName": "Mercado Fergo",
+      "category": "Bebidas",
       "name": "Cerveza Cristal ",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "price": 1.43,
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/51/59/5159ba30f1092199df7ea91342ac5cdf1dae9c620830b47ffa80ec01d41f851c/card.webp?v=1796499908640",
+      "price": 1.21,
       "stockStatus": "disponible"
     },
     {
@@ -6175,16 +6078,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvhc0z5604o220q6zzkoucci",
-      "businessId": "cmvh36kp403mq20q6lefppkqs",
-      "businessName": "Mercado Fergo",
-      "category": "Bebidas",
+      "id": "cmwruytiu01xv23nfvwxdb8dx",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
+      "category": "Comidas",
       "name": "Cerveza Cristal ",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/51/59/5159ba30f1092199df7ea91342ac5cdf1dae9c620830b47ffa80ec01d41f851c/card.webp?v=1796499908640",
-      "price": 1.21,
+      "price": 1.43,
       "stockStatus": "disponible"
     },
     {
@@ -6433,6 +6335,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvbzkwlc000mfouhq3tvzw1f",
+      "businessId": "cmvbzkj230000fouhgz7c5xwx",
+      "businessName": "Ditú San Antonio",
+      "category": "Bebidas",
+      "name": "Cerveza Shekels",
+      "shortDescription": "Cerveza importada.",
+      "longDescription": "Cerveza importada.",
+      "image": "🛍️",
+      "price": 1,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvbujmlm0018kcuhvrfkic9w",
       "businessId": "cmvbuj8jm0000kcuh16pb2y6b",
       "businessName": "Mercado Los Primos",
@@ -6454,18 +6368,6 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 1.36,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvbzkwlc000mfouhq3tvzw1f",
-      "businessId": "cmvbzkj230000fouhgz7c5xwx",
-      "businessName": "Ditú San Antonio",
-      "category": "Bebidas",
-      "name": "Cerveza Shekels",
-      "shortDescription": "Cerveza importada.",
-      "longDescription": "Cerveza importada.",
-      "image": "🛍️",
-      "price": 1,
       "stockStatus": "disponible"
     },
     {
@@ -6660,9 +6562,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjlgdi009m3ouhju9snvoo",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
+      "id": "cmufjm9cb00ei3ouhmwhijxxr",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
       "category": "Bebidas",
       "name": "Chaka",
       "shortDescription": "Se vende por unidad.",
@@ -6672,9 +6574,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjm9cb00ei3ouhmwhijxxr",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
+      "id": "cmufjlgdi009m3ouhju9snvoo",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
       "category": "Bebidas",
       "name": "Chaka",
       "shortDescription": "Se vende por unidad.",
@@ -6747,18 +6649,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjre5f00v63ouhhk56tmxl",
-      "businessId": "cmsw26idv000v1gjrf66xea8h",
-      "businessName": "Las Palmitas",
-      "category": "Bebidas",
-      "name": "Chelada",
-      "shortDescription": "Chelada.",
-      "longDescription": "Chelada.",
-      "image": "🛍️",
-      "price": 0.71,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc01jxm0024xcuhlqihvnhx",
       "businessId": "cmvc00xr40000xcuh2mnuls50",
       "businessName": "Piedra y Carbón",
@@ -6766,6 +6656,18 @@
       "name": "Chelada",
       "shortDescription": "Cervezas preparadas",
       "longDescription": "Cervezas preparadas",
+      "image": "🛍️",
+      "price": 0.71,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjre5f00v63ouhhk56tmxl",
+      "businessId": "cmsw26idv000v1gjrf66xea8h",
+      "businessName": "Las Palmitas",
+      "category": "Bebidas",
+      "name": "Chelada",
+      "shortDescription": "Chelada.",
+      "longDescription": "Chelada.",
       "image": "🛍️",
       "price": 0.71,
       "stockStatus": "disponible"
@@ -7520,18 +7422,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvv9n5450002bcuhxlsebsr7",
-      "businessId": "cmvlcuvw6056h20ox3spju6j2",
-      "businessName": "Agro Los PAD",
-      "category": "Comidas",
-      "name": "Col",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.86,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvv9mkcw000wpsuh9h5ptgpa",
       "businessId": "cmsw1ar39000g1gjrihyzo3r1",
       "businessName": "Agro Los Prietos",
@@ -7541,6 +7431,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 1,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvv9n5450002bcuhxlsebsr7",
+      "businessId": "cmvlcuvw6056h20ox3spju6j2",
+      "businessName": "Agro Los PAD",
+      "category": "Comidas",
+      "name": "Col",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.86,
       "stockStatus": "disponible"
     },
     {
@@ -8393,6 +8295,25 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmw6imf3x001w48uhp88u6mj6",
+      "businessId": "cmw6ilpy6000048uhn59sfbie",
+      "businessName": "K'Rico",
+      "category": "Comidas",
+      "name": "Crema de jamón",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 3,
+      "packaging": [
+        {
+          "id": "cmy6o61rv026j10o57hqy0ptz",
+          "name": "Termopack y jaba",
+          "price": 0.39
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvbtmf4w000ifkuhojpbj5q5",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -8420,25 +8341,6 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 2.86,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmw6imf3x001w48uhp88u6mj6",
-      "businessId": "cmw6ilpy6000048uhn59sfbie",
-      "businessName": "K'Rico",
-      "category": "Comidas",
-      "name": "Crema de jamón",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 3,
-      "packaging": [
-        {
-          "id": "cmy6o61rv026j10o57hqy0ptz",
-          "name": "Termopack y jaba",
-          "price": 0.39
-        }
-      ],
       "stockStatus": "disponible"
     },
     {
@@ -8518,25 +8420,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmw6imemv001u48uhr8ii0ns6",
-      "businessId": "cmw6ilpy6000048uhn59sfbie",
-      "businessName": "K'Rico",
-      "category": "Comidas",
-      "name": "Crema de queso",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 2.86,
-      "packaging": [
-        {
-          "id": "cmy6o61rv026j10o57hqy0ptz",
-          "name": "Termopack y jaba",
-          "price": 0.39
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbtmbk6000efkuhz63q336b",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -8569,6 +8452,25 @@
           "id": "cmy4itgqn04td0jnwib5xk1dm",
           "name": "Termopack",
           "price": 0.43
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmw6imemv001u48uhr8ii0ns6",
+      "businessId": "cmw6ilpy6000048uhn59sfbie",
+      "businessName": "K'Rico",
+      "category": "Comidas",
+      "name": "Crema de queso",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 2.86,
+      "packaging": [
+        {
+          "id": "cmy6o61rv026j10o57hqy0ptz",
+          "name": "Termopack y jaba",
+          "price": 0.39
         }
       ],
       "stockStatus": "disponible"
@@ -8702,19 +8604,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvmt57dd08xk20oxngd4raw1",
-      "businessId": "cmvms7q3j08tg20oxvwo6dyfo",
-      "businessName": "Bella Spring Faciales",
-      "category": "Comidas",
-      "name": "Crema nocturna ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/41/d5/41d58263267b87ebd7bfb38939ced0235d5e5a21c8c02bd2a34cb3ae7872dd57/card.webp?v=1793557776104",
-      "price": 25,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvmt930f08yz20oxbbfrxuar",
       "businessId": "cmvms7q3j08tg20oxvwo6dyfo",
       "businessName": "Bella Spring Faciales",
@@ -8724,6 +8613,19 @@
       "longDescription": "",
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/ca/7a/ca7a88bbee9e03325961747fbc9976e8edfd24754aad1153e0ec00fba200b5f3/card.webp?v=1793557777421",
+      "price": 25,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvmt57dd08xk20oxngd4raw1",
+      "businessId": "cmvms7q3j08tg20oxvwo6dyfo",
+      "businessName": "Bella Spring Faciales",
+      "category": "Comidas",
+      "name": "Crema nocturna ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/41/d5/41d58263267b87ebd7bfb38939ced0235d5e5a21c8c02bd2a34cb3ae7872dd57/card.webp?v=1793557776104",
       "price": 25,
       "stockStatus": "disponible"
     },
@@ -9134,18 +9036,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmv9ue5c900ax1gqa6czkqkk8",
-      "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
-      "businessName": "Charcutería Luis",
-      "category": "Comidas",
-      "name": "Croquetas ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.04,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmusgiuwb00lx1gpbiwf1mowb",
       "businessId": "cmusfo79600jo1gpbv6ugd9gt",
       "businessName": "Carniceria el Yompy",
@@ -9156,19 +9046,6 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/c7/47/c747d7d8d6d7fd6b98bc9b853f5e3af2fcc83a23e615978fd83851e3649f8200/card.webp?v=1792778608123",
       "price": 0.04,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmv070lh402d31ynwiciytabs",
-      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
-      "businessName": "Mercado DAF",
-      "category": "Comidas",
-      "name": "Croquetas ",
-      "shortDescription": "Croquetas 10 unidades ",
-      "longDescription": "Croquetas 10 unidades ",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/ac/80/ac801db460ae59f19c2ad3909631a43c19a65d7ed21a2a8d91f835d983670732/card.webp?v=1792779071372",
-      "price": 0.36,
       "stockStatus": "disponible"
     },
     {
@@ -9188,6 +9065,31 @@
           "price": 0.43
         }
       ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmv9ue5c900ax1gqa6czkqkk8",
+      "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
+      "businessName": "Charcutería Luis",
+      "category": "Comidas",
+      "name": "Croquetas ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.04,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmv070lh402d31ynwiciytabs",
+      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
+      "businessName": "Mercado DAF",
+      "category": "Comidas",
+      "name": "Croquetas ",
+      "shortDescription": "Croquetas 10 unidades ",
+      "longDescription": "Croquetas 10 unidades ",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/ac/80/ac801db460ae59f19c2ad3909631a43c19a65d7ed21a2a8d91f835d983670732/card.webp?v=1792779071372",
+      "price": 0.36,
       "stockStatus": "disponible"
     },
     {
@@ -9747,19 +9649,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmwgg9ymr0nui1zqvuxeygepf",
-      "businessId": "cmsw0l3f600031gjrewm3turo",
-      "businessName": "El Mercadito",
-      "category": "Comidas",
-      "name": "Detergente Albaraka",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/fd/f5/fdf560e1bce57cffd82e66c8d614955b732598977ce8829f4ece146e6cd5c68e/card.webp?v=1795811549817",
-      "price": 1.86,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvhdrby5004k1gpne7fndoka",
       "businessId": "cmvh36kp403mq20q6lefppkqs",
       "businessName": "Mercado Fergo",
@@ -9799,6 +9688,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmufjlvzq00ci3ouhub2dojfx",
+      "businessId": "cmsw0l3f600031gjrewm3turo",
+      "businessName": "El Mercadito",
+      "category": "Regalos",
+      "name": "Detergente Defá 500 g",
+      "shortDescription": "Detergente Defá, paquete de 500 g.",
+      "longDescription": "Detergente Defá, paquete de 500 g.",
+      "image": "🛍️",
+      "price": 1.86,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmxgfmv1u02sn21nrq77btloy",
       "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
       "businessName": "Charcutería Luis",
@@ -9822,19 +9723,6 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/a2/28/a228f513f49d89d187120f803f7a1a1d44a5876597ddef901c4fd2eedb21db81/card.webp?v=1797358699185",
       "price": 1.86,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvvkvei503xw1yontnlg23eb",
-      "businessId": "cmsw0l3f600031gjrewm3turo",
-      "businessName": "El Mercadito",
-      "category": "Comidas",
-      "name": "Detergente Fefe",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/cb/7d/cb7dbd775ebbbb286d8788d4f5ee409e4db3ceec903a616ad90cfc0b500b215e/card.webp?v=1794835332121",
-      "price": 3.43,
       "stockStatus": "disponible"
     },
     {
@@ -10164,19 +10052,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmy8valqo06jk10o5yugw40zy",
-      "businessId": "cmsw2ip0r001d1gjrlt0ekpya",
-      "businessName": "Frappio",
-      "category": "Regalos",
-      "name": "Dulce Tres Leches",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/c4/ef/c4ef7d2e4c2bfcab0d89c9567435c4c0cc351fb66492b6fd1671165f4d6822a3/card.webp?v=1798558501776",
-      "price": 1.79,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxpi7p7l01m11in2jtdcglhz",
       "businessId": "cmsxgsly600061ge0qtm5p3s1",
       "businessName": "Dulce Momento",
@@ -10332,18 +10207,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmu7tnstw002ebouhv1lxk6rl",
-      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
-      "businessName": "Bar Restaurante DLM",
-      "category": "Bebidas",
-      "name": "Energético",
-      "shortDescription": "Bebidas · Refrescantes y Energéticas",
-      "longDescription": "Bebidas · Refrescantes y Energéticas",
-      "image": "🛍️",
-      "price": 1.07,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmx7oyajj02q422p42c7wyf9r",
       "businessId": "cmtloxd8d000y1gksrxoq23wp",
       "businessName": "4 Esquinas",
@@ -10356,15 +10219,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc01hap001uxcuhaap2vpqh",
-      "businessId": "cmvc00xr40000xcuh2mnuls50",
-      "businessName": "Piedra y Carbón",
+      "id": "cmu7tnstw002ebouhv1lxk6rl",
+      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
+      "businessName": "Bar Restaurante DLM",
       "category": "Bebidas",
-      "name": "Energizante",
-      "shortDescription": "Bebidas",
-      "longDescription": "Bebidas",
+      "name": "Energético",
+      "shortDescription": "Bebidas · Refrescantes y Energéticas",
+      "longDescription": "Bebidas · Refrescantes y Energéticas",
       "image": "🛍️",
-      "price": 2.28,
+      "price": 1.07,
       "stockStatus": "disponible"
     },
     {
@@ -10389,6 +10252,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 1,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc01hap001uxcuhaap2vpqh",
+      "businessId": "cmvc00xr40000xcuh2mnuls50",
+      "businessName": "Piedra y Carbón",
+      "category": "Bebidas",
+      "name": "Energizante",
+      "shortDescription": "Bebidas",
+      "longDescription": "Bebidas",
+      "image": "🛍️",
+      "price": 2.28,
       "stockStatus": "disponible"
     },
     {
@@ -10429,18 +10304,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjlgqu009p3ouhgw76sx1g",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
-      "category": "Bebidas",
-      "name": "Energizante Grande",
-      "shortDescription": "Se vende por unidad.",
-      "longDescription": "Se vende por unidad.",
-      "image": "🛍️",
-      "price": 0.93,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufjm9y100em3ouh3g2cktap",
       "businessId": "cmsw1frzv000h1gjre7l07ygd",
       "businessName": "La Marina",
@@ -10450,6 +10313,18 @@
       "longDescription": "Se vende por unidad.",
       "image": "🛍️",
       "price": 1,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjlgqu009p3ouhgw76sx1g",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
+      "category": "Bebidas",
+      "name": "Energizante Grande",
+      "shortDescription": "Se vende por unidad.",
+      "longDescription": "Se vende por unidad.",
+      "image": "🛍️",
+      "price": 0.93,
       "stockStatus": "disponible"
     },
     {
@@ -10632,18 +10507,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufk25g201pu3ouh4iqelf46",
-      "businessId": "cmtloxd8d000y1gksrxoq23wp",
-      "businessName": "4 Esquinas",
-      "category": "Regalos",
-      "name": "Ensalada Fría",
-      "shortDescription": "Ensalada fría.",
-      "longDescription": "Ensalada fría.",
-      "image": "🛍️",
-      "price": 0.57,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbzvwr1002eb8uh240wltrm",
       "businessId": "cmvbzv7q60000b8uh0s585zb6",
       "businessName": "Los Arcos Viejos",
@@ -10653,6 +10516,18 @@
       "longDescription": "Entrantes",
       "image": "🛍️",
       "price": 3.57,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufk25g201pu3ouh4iqelf46",
+      "businessId": "cmtloxd8d000y1gksrxoq23wp",
+      "businessName": "4 Esquinas",
+      "category": "Regalos",
+      "name": "Ensalada Fría",
+      "shortDescription": "Ensalada fría.",
+      "longDescription": "Ensalada fría.",
+      "image": "🛍️",
+      "price": 0.57,
       "stockStatus": "disponible"
     },
     {
@@ -10750,6 +10625,24 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvbtmv4e0016fkuh9ef1x1pk",
+      "businessId": "cmvbtlyt80000fkuhqfpj426m",
+      "businessName": "Martinica",
+      "category": "Comidas",
+      "name": "Ensalada mixta",
+      "shortDescription": "Ensaladas",
+      "longDescription": "Ensaladas",
+      "image": "🛍️",
+      "price": 1,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.36
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmu7qpb590022dkuhse09eq5y",
       "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
       "businessName": "Bar Restaurante DLM",
@@ -10764,24 +10657,6 @@
           "id": "cmy4itgqn04td0jnwib5xk1dm",
           "name": "Termopack",
           "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvbtmv4e0016fkuh9ef1x1pk",
-      "businessId": "cmvbtlyt80000fkuhqfpj426m",
-      "businessName": "Martinica",
-      "category": "Comidas",
-      "name": "Ensalada mixta",
-      "shortDescription": "Ensaladas",
-      "longDescription": "Ensaladas",
-      "image": "🛍️",
-      "price": 1,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.36
         }
       ],
       "stockStatus": "disponible"
@@ -12522,6 +12397,24 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmufjr8gq00tq3ouh6rhnwhxz",
+      "businessId": "cmsw26idv000v1gjrf66xea8h",
+      "businessName": "Las Palmitas",
+      "category": "Regalos",
+      "name": "Flan",
+      "shortDescription": "Flan casero.",
+      "longDescription": "Flan casero.",
+      "image": "🛍️",
+      "price": 0.86,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.29
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmw6inch1005248uh7iq0gm1j",
       "businessId": "cmw6ilpy6000048uhn59sfbie",
       "businessName": "K'Rico",
@@ -12541,27 +12434,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmxz36ixi00gv0uqki685zm9t",
-      "businessId": "cmtlzmags000i1gfdf8ybrfj4",
-      "businessName": "Ella y Yo",
+      "id": "cmwqwj15100kk23nf8td5bxei",
+      "businessId": "cmvwhztaj0000mwuhp3v9547v",
+      "businessName": "Rico Sazón",
       "category": "Comidas",
       "name": "Flan",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "price": 0.64,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjr8gq00tq3ouh6rhnwhxz",
-      "businessId": "cmsw26idv000v1gjrf66xea8h",
-      "businessName": "Las Palmitas",
-      "category": "Regalos",
-      "name": "Flan",
-      "shortDescription": "Flan casero.",
-      "longDescription": "Flan casero.",
-      "image": "🛍️",
-      "price": 0.86,
+      "price": 0.57,
       "packaging": [
         {
           "name": "Termopack",
@@ -12583,21 +12464,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmwqwj15100kk23nf8td5bxei",
-      "businessId": "cmvwhztaj0000mwuhp3v9547v",
-      "businessName": "Rico Sazón",
+      "id": "cmxz36ixi00gv0uqki685zm9t",
+      "businessId": "cmtlzmags000i1gfdf8ybrfj4",
+      "businessName": "Ella y Yo",
       "category": "Comidas",
       "name": "Flan",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "price": 0.57,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.29
-        }
-      ],
+      "price": 0.64,
       "stockStatus": "disponible"
     },
     {
@@ -12635,7 +12510,7 @@
       "shortDescription": "Refrescante bebida frappé (12 oz) a base de café y leche, con galletas de chocolate batidas para un toque crujiente, sirope y galletas de decoración.",
       "longDescription": "Refrescante bebida frappé (12 oz) a base de café y leche, con galletas de chocolate batidas para un toque crujiente, sirope y galletas de decoración.",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/85/7f/857f745bb3dedcf4627c426572951309f8e4efca6848734415c4b92c5fd06cc0/card.webp?v=1798560218231",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/85/7f/857f745bb3dedcf4627c426572951309f8e4efca6848734415c4b92c5fd06cc0/card.webp?v=1798652945602",
       "price": 1.5,
       "addons": [
         {
@@ -12810,7 +12685,7 @@
       "shortDescription": "Refrescante bebida frappé (12 oz) a base de café y leche, con chocolate, sirope y galletas de chocolate espolvoreadas.",
       "longDescription": "Refrescante bebida frappé (12 oz) a base de café y leche, con chocolate, sirope y galletas de chocolate espolvoreadas.",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/8f/df/8fdf4a5504f9ee0d71fe718a587ac1f058f012a63c89da07bd6b834d7ac0983e/card.webp?v=1798560260333",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/8f/df/8fdf4a5504f9ee0d71fe718a587ac1f058f012a63c89da07bd6b834d7ac0983e/card.webp?v=1798652951914",
       "price": 1.36,
       "addons": [
         {
@@ -13204,18 +13079,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc08t0u000u3ouhf9q4irvh",
-      "businessId": "cmvc08kln00003ouhenv0j1ml",
-      "businessName": "Mercado Garaje Verde",
-      "category": "Comidas",
-      "name": "Frijol negro",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.79,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc0soe6000u18uhteavvmk3",
       "businessId": "cmvc0sfko000018uh6izascg8",
       "businessName": "Variedades en Vivanco",
@@ -13225,6 +13088,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 0.71,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc08t0u000u3ouhf9q4irvh",
+      "businessId": "cmvc08kln00003ouhenv0j1ml",
+      "businessName": "Mercado Garaje Verde",
+      "category": "Comidas",
+      "name": "Frijol negro",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.79,
       "stockStatus": "disponible"
     },
     {
@@ -13334,22 +13209,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjrl4x00xf3ouhsifixoxa",
-      "businessId": "cmsw26idv000v1gjrf66xea8h",
-      "businessName": "Las Palmitas",
+      "id": "cmvbzvv74002ab8uh0j27yp0c",
+      "businessId": "cmvbzv7q60000b8uh0s585zb6",
+      "businessName": "Los Arcos Viejos",
       "category": "Comidas",
       "name": "Frituras de Malanga",
-      "shortDescription": "Frituras de malanga.",
-      "longDescription": "Frituras de malanga.",
+      "shortDescription": "Entrantes",
+      "longDescription": "Entrantes",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/6e/63/6e63137ab4e2314db23b1fc3801d9ef8f3cc43024d80de154179099f2fb4999d/card.webp?v=1794166873671",
-      "price": 1.43,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.29
-        }
-      ],
+      "price": 3.14,
       "stockStatus": "disponible"
     },
     {
@@ -13372,15 +13240,22 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbzvv74002ab8uh0j27yp0c",
-      "businessId": "cmvbzv7q60000b8uh0s585zb6",
-      "businessName": "Los Arcos Viejos",
+      "id": "cmufjrl4x00xf3ouhsifixoxa",
+      "businessId": "cmsw26idv000v1gjrf66xea8h",
+      "businessName": "Las Palmitas",
       "category": "Comidas",
       "name": "Frituras de Malanga",
-      "shortDescription": "Entrantes",
-      "longDescription": "Entrantes",
+      "shortDescription": "Frituras de malanga.",
+      "longDescription": "Frituras de malanga.",
       "image": "🛍️",
-      "price": 3.14,
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/6e/63/6e63137ab4e2314db23b1fc3801d9ef8f3cc43024d80de154179099f2fb4999d/card.webp?v=1794166873671",
+      "price": 1.43,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.29
+        }
+      ],
       "stockStatus": "disponible"
     },
     {
@@ -13564,8 +13439,8 @@
       "shortDescription": "Galleta Mimi's sabor chocolate banana",
       "longDescription": "Galleta Mimi's sabor chocolate banana",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/21/a5/21a5bfba1b1684e1d659089dacda50bd0f92095e8af09a4f657238192cccdb37/card.webp?v=1793797902393",
-      "price": 0.29,
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/21/a5/21a5bfba1b1684e1d659089dacda50bd0f92095e8af09a4f657238192cccdb37/card.webp?v=1798656733370",
+      "price": 0.36,
       "stockStatus": "disponible"
     },
     {
@@ -13761,6 +13636,19 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmyahuf1s0a7m10o5bdp97q96",
+      "businessId": "cmsw0l3f600031gjrewm3turo",
+      "businessName": "El Mercadito",
+      "category": "Comidas",
+      "name": "Galletas crokies",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/37/f4/37f4041632f89d5daf4406b158279d561827165bedbb6a370fe648bcbe0b068c/card.webp?v=1798656843952",
+      "price": 0.36,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmxbzkimh01zb20p89z0j3fy1",
       "businessId": "cmvh36kp403mq20q6lefppkqs",
       "businessName": "Mercado Fergo",
@@ -13798,19 +13686,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmxbvxw4e01gh20p8djbclerw",
-      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
-      "businessName": "Mercado DAF",
-      "category": "Comidas",
-      "name": "Galletas de Soda ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/23/93/2393994a2dbc31635b1de3a5078edb74887d44b8c9c2242bc3a7ca752ccdc7ec/card.webp?v=1796564204510",
-      "price": 0.5,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvie02dp02cs1gpn1j03wu1h",
       "businessId": "cmvh36kp403mq20q6lefppkqs",
       "businessName": "Mercado Fergo",
@@ -13821,6 +13696,19 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/9c/b1/9cb1c62bf55803c592fe1fb842ce5cc54c6e10b249a2c5ece87f4ba14ef443a0/card.webp?v=1792779658741",
       "price": 1.14,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmxbvxw4e01gh20p8djbclerw",
+      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
+      "businessName": "Mercado DAF",
+      "category": "Comidas",
+      "name": "Galletas de Soda ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/23/93/2393994a2dbc31635b1de3a5078edb74887d44b8c9c2242bc3a7ca752ccdc7ec/card.webp?v=1796564204510",
+      "price": 0.5,
       "stockStatus": "disponible"
     },
     {
@@ -14132,24 +14020,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc011vx000excuhtlzyv868",
-      "businessId": "cmvc00xr40000xcuh2mnuls50",
-      "businessName": "Piedra y Carbón",
-      "category": "Comidas",
-      "name": "Garbanzos fritos",
-      "shortDescription": "Entrantes",
-      "longDescription": "Entrantes",
-      "image": "🛍️",
-      "price": 3.71,
-      "packaging": [
-        {
-          "name": "Contenedor",
-          "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbtmuca0014fkuhokl86qay",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -14163,6 +14033,24 @@
         {
           "name": "Termopack",
           "price": 0.36
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc011vx000excuhtlzyv868",
+      "businessId": "cmvc00xr40000xcuh2mnuls50",
+      "businessName": "Piedra y Carbón",
+      "category": "Comidas",
+      "name": "Garbanzos fritos",
+      "shortDescription": "Entrantes",
+      "longDescription": "Entrantes",
+      "image": "🛍️",
+      "price": 3.71,
+      "packaging": [
+        {
+          "name": "Contenedor",
+          "price": 0.43
         }
       ],
       "stockStatus": "disponible"
@@ -14194,18 +14082,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufk25z501pz3ouh2gjoho1f",
-      "businessId": "cmtloxd8d000y1gksrxoq23wp",
-      "businessName": "4 Esquinas",
-      "category": "Regalos",
-      "name": "Gelatina",
-      "shortDescription": "Gelatina.",
-      "longDescription": "Gelatina.",
-      "image": "🛍️",
-      "price": 0.29,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmx6bd5gg00rz22p4od67ui0u",
       "businessId": "cmsw0l3f600031gjrewm3turo",
       "businessName": "El Mercadito",
@@ -14215,6 +14091,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 0.5,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufk25z501pz3ouh2gjoho1f",
+      "businessId": "cmtloxd8d000y1gksrxoq23wp",
+      "businessName": "4 Esquinas",
+      "category": "Regalos",
+      "name": "Gelatina",
+      "shortDescription": "Gelatina.",
+      "longDescription": "Gelatina.",
+      "image": "🛍️",
+      "price": 0.29,
       "stockStatus": "disponible"
     },
     {
@@ -15148,6 +15036,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmy1p35cq02iu0pop89xajh44",
+      "businessId": "cmubpwjqg00021gg4qerd7p0k",
+      "businessName": "Los Barca - Mercado",
+      "category": "Comidas",
+      "name": "Huevos frescos (cartón)",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 10,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvc0boib000k0wuhny4ft10a",
       "businessId": "cmvc0apc200000wuh2hvjun6b",
       "businessName": "Charcutería Los Pitas",
@@ -15158,18 +15058,6 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/39/65/3965a81ae8420dcd004779bc405c888b6c6b45634c37353855ed3cd6ee1164b6/card.webp?v=1795785792200",
       "price": 4.69,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmy1p35cq02iu0pop89xajh44",
-      "businessId": "cmubpwjqg00021gg4qerd7p0k",
-      "businessName": "Los Barca - Mercado",
-      "category": "Comidas",
-      "name": "Huevos frescos (cartón)",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 10,
       "stockStatus": "disponible"
     },
     {
@@ -15561,19 +15449,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmxbvu6fc01fi20p8hocyy0ux",
-      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
-      "businessName": "Mercado DAF",
-      "category": "Comidas",
-      "name": "Jabón de Baño ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/dd/78/dd7853d86c11e71253b975ee11f8107964c715aea8510fc976b379be3142fd95/card.webp?v=1796564031240",
-      "price": 1.19,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxmomfyb016z1jom6y1pecth",
       "businessId": "cmt37zq5i001y1ggm1ukr5li1",
       "businessName": "Mercado DAF",
@@ -15584,6 +15459,19 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/3d/81/3d8183a345171aaf5efc4e578e87eeeeb1fbdceb8878b8e4b405b949ef521bde/card.webp?v=1797217040963",
       "price": 1.21,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmxbvu6fc01fi20p8hocyy0ux",
+      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
+      "businessName": "Mercado DAF",
+      "category": "Comidas",
+      "name": "Jabón de Baño ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/dd/78/dd7853d86c11e71253b975ee11f8107964c715aea8510fc976b379be3142fd95/card.webp?v=1796564031240",
+      "price": 1.19,
       "stockStatus": "disponible"
     },
     {
@@ -15911,18 +15799,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmxm9797t00gk1jq47wspg0w1",
-      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
-      "businessName": "Carniceria el Yompy",
-      "category": "Comidas",
-      "name": "Jamón especial ahumado ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 2.21,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxgfixm802p621nrii7o9thp",
       "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
       "businessName": "Charcutería Luis",
@@ -15932,6 +15808,18 @@
       "longDescription": "",
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/a5/cf/a5cfc955e7838e8fe4100ddc2c3d98b9c6b05503aa62c843979327080b7cbc8e/card.webp?v=1796838963632",
+      "price": 2.21,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmxm9797t00gk1jq47wspg0w1",
+      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
+      "businessName": "Carniceria el Yompy",
+      "category": "Comidas",
+      "name": "Jamón especial ahumado ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
       "price": 2.21,
       "stockStatus": "disponible"
     },
@@ -16106,18 +15994,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvpa9bqi04nv1zkr81rypveu",
-      "businessId": "cmvc0apc200000wuh2hvjun6b",
-      "businessName": "Charcutería Los Pitas",
-      "category": "Comidas",
-      "name": "Jamonada ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 1.14,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxgfi9j702ol21nrmn3x7che",
       "businessId": "cmsw0l3f600031gjrewm3turo",
       "businessName": "El Mercadito",
@@ -16128,6 +16004,18 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/04/bd/04bd57cb06b555aa2dcf75b14b2134a7c0e24dfb13e87c2b1aa97ac12e34c12f/card.webp?v=1796838932419",
       "price": 2.14,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvpa9bqi04nv1zkr81rypveu",
+      "businessId": "cmvc0apc200000wuh2hvjun6b",
+      "businessName": "Charcutería Los Pitas",
+      "category": "Comidas",
+      "name": "Jamonada ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 1.14,
       "stockStatus": "disponible"
     },
     {
@@ -16573,18 +16461,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjm98t00eh3ouhjgsc5d3p",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
-      "category": "Bebidas",
-      "name": "Jugo de Cajita",
-      "shortDescription": "Se vende por unidad.",
-      "longDescription": "Se vende por unidad.",
-      "image": "🛍️",
-      "price": 0.57,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufjlg9o009k3ouhk2nv1528",
       "businessId": "cmsw1hb6g000i1gjrzo23cub7",
       "businessName": "Los Macus",
@@ -16609,6 +16485,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmufjm98t00eh3ouhjgsc5d3p",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
+      "category": "Bebidas",
+      "name": "Jugo de Cajita",
+      "shortDescription": "Se vende por unidad.",
+      "longDescription": "Se vende por unidad.",
+      "image": "🛍️",
+      "price": 0.57,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmxs693qx06uq1in29v8jgyl8",
       "businessId": "cmxs3tyll06ez1in28auh1wxz",
       "businessName": "Restaurante La Húngara ",
@@ -16628,18 +16516,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmw6inatp004w48uhc5f5nf1g",
-      "businessId": "cmw6ilpy6000048uhn59sfbie",
-      "businessName": "K'Rico",
-      "category": "Bebidas",
-      "name": "Jugo de lata",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.86,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmu7tnuvg002kbouhbpxqcacr",
       "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
       "businessName": "Bar Restaurante DLM",
@@ -16649,6 +16525,18 @@
       "longDescription": "Bebidas · Refrescantes y Energéticas",
       "image": "🛍️",
       "price": 0.79,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmw6inatp004w48uhc5f5nf1g",
+      "businessId": "cmw6ilpy6000048uhn59sfbie",
+      "businessName": "K'Rico",
+      "category": "Bebidas",
+      "name": "Jugo de lata",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.86,
       "stockStatus": "disponible"
     },
     {
@@ -16795,9 +16683,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjlid300a23ouhfq67vmrn",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
+      "id": "cmufjmb1200ez3ouhb5bkigpe",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
       "category": "Bebidas",
       "name": "Kermato",
       "shortDescription": "Se vende por unidad.",
@@ -16819,9 +16707,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjmb1200ez3ouhb5bkigpe",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
+      "id": "cmufjlid300a23ouhfq67vmrn",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
       "category": "Bebidas",
       "name": "Kermato",
       "shortDescription": "Se vende por unidad.",
@@ -16905,6 +16793,32 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvtj38ul00f3wcuh131fcvhg",
+      "businessId": "cmvtir5460000wcuhkvo10gfv",
+      "businessName": "3B Store",
+      "category": "Comidas",
+      "name": "Kit de 30 Globos",
+      "shortDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
+      "longDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/d4/f5/d4f5af1f3fced47df47abc95315be0f7f33b0308dfb0b4b601929678fce0f998/card.webp?v=1793278603638",
+      "price": 7,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvtj3f8200f9wcuhqdvsefwh",
+      "businessId": "cmvtir5460000wcuhkvo10gfv",
+      "businessName": "3B Store",
+      "category": "Comidas",
+      "name": "Kit de 30 Globos",
+      "shortDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
+      "longDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/49/78/49780aff6d1064d6fc1938f147db3cc48e8b8ee7bd5d1615ba104aec7b2d7b10/card.webp?v=1793278606832",
+      "price": 7,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvtj3iwd00ffwcuhdb6mm22p",
       "businessId": "cmvtir5460000wcuhkvo10gfv",
       "businessName": "3B Store",
@@ -16931,19 +16845,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvtj3f8200f9wcuhqdvsefwh",
-      "businessId": "cmvtir5460000wcuhkvo10gfv",
-      "businessName": "3B Store",
-      "category": "Comidas",
-      "name": "Kit de 30 Globos",
-      "shortDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
-      "longDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/49/78/49780aff6d1064d6fc1938f147db3cc48e8b8ee7bd5d1615ba104aec7b2d7b10/card.webp?v=1793278606832",
-      "price": 7,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvtj3gq800fcwcuh9a0lsq6u",
       "businessId": "cmvtir5460000wcuhkvo10gfv",
       "businessName": "3B Store",
@@ -16953,19 +16854,6 @@
       "longDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/4c/6d/4c6d5b176ff0da9e8d706c0c5a7c4427a9ab36e9619af2037a2d5390a5c079c0/card.webp?v=1793278606162",
-      "price": 7,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvtj38ul00f3wcuh131fcvhg",
-      "businessId": "cmvtir5460000wcuhkvo10gfv",
-      "businessName": "3B Store",
-      "category": "Comidas",
-      "name": "Kit de 30 Globos",
-      "shortDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
-      "longDescription": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/d4/f5/d4f5af1f3fced47df47abc95315be0f7f33b0308dfb0b4b601929678fce0f998/card.webp?v=1793278603638",
       "price": 7,
       "stockStatus": "disponible"
     },
@@ -17086,24 +16974,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbtof4h003ofkuh4fmurocj",
-      "businessId": "cmvbtlyt80000fkuhqfpj426m",
-      "businessName": "Martinica",
-      "category": "Comidas",
-      "name": "Langosta al ajillo",
-      "shortDescription": "Langosta",
-      "longDescription": "Langosta",
-      "image": "🛍️",
-      "price": 6.43,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.36
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmw6imtl9003c48uhwkmlp3j8",
       "businessId": "cmw6ilpy6000048uhn59sfbie",
       "businessName": "K'Rico",
@@ -17118,6 +16988,24 @@
           "id": "cmy6o61rv026j10o57hqy0ptz",
           "name": "Termopack y jaba",
           "price": 0.39
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvbtof4h003ofkuh4fmurocj",
+      "businessId": "cmvbtlyt80000fkuhqfpj426m",
+      "businessName": "Martinica",
+      "category": "Comidas",
+      "name": "Langosta al ajillo",
+      "shortDescription": "Langosta",
+      "longDescription": "Langosta",
+      "image": "🛍️",
+      "price": 6.43,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.36
         }
       ],
       "stockStatus": "disponible"
@@ -17756,18 +17644,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc0t1af001y18uh8czpnz1a",
-      "businessId": "cmvc0sfko000018uh6izascg8",
-      "businessName": "Variedades en Vivanco",
-      "category": "Comidas",
-      "name": "Leche evaporada",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 1.36,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmusgvcd4002zr0uh525nk1vy",
       "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
       "businessName": "Charcutería Luis",
@@ -17781,16 +17657,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvzqxsse04831zo6mx91fu3d",
-      "businessId": "cmsxgx1r5000a1ge0idapiwm1",
-      "businessName": "Tu Kprichito",
+      "id": "cmvc0t1af001y18uh8czpnz1a",
+      "businessId": "cmvc0sfko000018uh6izascg8",
+      "businessName": "Variedades en Vivanco",
       "category": "Comidas",
-      "name": "Leche evaporada ",
+      "name": "Leche evaporada",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/f9/8f/f98f7ee962895177b936974b6490aaf636823431a6728e793bdfeef92fa9b000/card.webp?v=1795697097108",
-      "price": 1.43,
+      "price": 1.36,
       "stockStatus": "disponible"
     },
     {
@@ -17804,6 +17679,19 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/9c/62/9c6290df0485ca28e1aad33f98688a06e3fa339dd4fad998bdbea25c588f7a8b/card.webp?v=1796498455773",
       "price": 1.5,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvzqxsse04831zo6mx91fu3d",
+      "businessId": "cmsxgx1r5000a1ge0idapiwm1",
+      "businessName": "Tu Kprichito",
+      "category": "Comidas",
+      "name": "Leche evaporada ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/f9/8f/f98f7ee962895177b936974b6490aaf636823431a6728e793bdfeef92fa9b000/card.webp?v=1795697097108",
+      "price": 1.43,
       "stockStatus": "disponible"
     },
     {
@@ -18152,18 +18040,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc0sged000218uhf1ghcx84",
-      "businessId": "cmvc0sfko000018uh6izascg8",
-      "businessName": "Variedades en Vivanco",
-      "category": "Comidas",
-      "name": "Limón",
-      "shortDescription": "Precio por libra.",
-      "longDescription": "Precio por libra.",
-      "image": "🛍️",
-      "price": 1.21,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvtjr4ho000o9guhwzwona4q",
       "businessId": "cmvtjqp8700009guhfv71x8mh",
       "businessName": "Yoan Carlos Agro",
@@ -18173,6 +18049,18 @@
       "longDescription": "Precio por libra.",
       "image": "🛍️",
       "price": 1.29,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc0sged000218uhf1ghcx84",
+      "businessId": "cmvc0sfko000018uh6izascg8",
+      "businessName": "Variedades en Vivanco",
+      "category": "Comidas",
+      "name": "Limón",
+      "shortDescription": "Precio por libra.",
+      "longDescription": "Precio por libra.",
+      "image": "🛍️",
+      "price": 1.21,
       "stockStatus": "disponible"
     },
     {
@@ -18465,19 +18353,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufk5nr001yj3ouhhzp763e2",
-      "businessId": "cmu47egmg00161hag3nvutfom",
-      "businessName": "La Pino - Tienda de Alimentos",
-      "category": "Comidas",
-      "name": "Lomo Ahumado",
-      "shortDescription": "Lomo ahumado, precio por libra.",
-      "longDescription": "Lomo ahumado, precio por libra.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/86/33/86333324d2d00ca3861fa6bed0b73f76be02c8b545952f5244d24af717803e77/card.webp?v=1792778291931",
-      "price": 3.43,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufjlcuw008q3ouhecxrusep",
       "businessId": "cmsw1hb6g000i1gjrzo23cub7",
       "businessName": "Los Macus",
@@ -18517,6 +18392,19 @@
           "price": 0.2
         }
       ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufk5nr001yj3ouhhzp763e2",
+      "businessId": "cmu47egmg00161hag3nvutfom",
+      "businessName": "La Pino - Tienda de Alimentos",
+      "category": "Comidas",
+      "name": "Lomo Ahumado",
+      "shortDescription": "Lomo ahumado, precio por libra.",
+      "longDescription": "Lomo ahumado, precio por libra.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/86/33/86333324d2d00ca3861fa6bed0b73f76be02c8b545952f5244d24af717803e77/card.webp?v=1792778291931",
+      "price": 3.43,
       "stockStatus": "disponible"
     },
     {
@@ -18980,15 +18868,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjlg5h009j3ouhnw8oqfb9",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
+      "id": "cmvbzvqha001ub8uhjdr56mvu",
+      "businessId": "cmvbzv7q60000b8uh0s585zb6",
+      "businessName": "Los Arcos Viejos",
       "category": "Bebidas",
       "name": "Malta",
-      "shortDescription": "Se vende por unidad.",
-      "longDescription": "Se vende por unidad.",
+      "shortDescription": "Líquidos",
+      "longDescription": "Líquidos",
       "image": "🛍️",
-      "price": 1,
+      "price": 1.14,
       "stockStatus": "disponible"
     },
     {
@@ -19004,15 +18892,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbzvqha001ub8uhjdr56mvu",
-      "businessId": "cmvbzv7q60000b8uh0s585zb6",
-      "businessName": "Los Arcos Viejos",
+      "id": "cmufjlg5h009j3ouhnw8oqfb9",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
       "category": "Bebidas",
       "name": "Malta",
-      "shortDescription": "Líquidos",
-      "longDescription": "Líquidos",
+      "shortDescription": "Se vende por unidad.",
+      "longDescription": "Se vende por unidad.",
       "image": "🛍️",
-      "price": 1.14,
+      "price": 1,
       "stockStatus": "disponible"
     },
     {
@@ -19028,18 +18916,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmw6inbc3004y48uhsg1m24oo",
-      "businessId": "cmw6ilpy6000048uhn59sfbie",
-      "businessName": "K'Rico",
-      "category": "Bebidas",
-      "name": "Malta",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.86,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmu7tnqc3002abouhsno34t4u",
       "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
       "businessName": "Bar Restaurante DLM",
@@ -19052,15 +18928,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjm8um00ee3ouhrslakgni",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
+      "id": "cmw6inbc3004y48uhsg1m24oo",
+      "businessId": "cmw6ilpy6000048uhn59sfbie",
+      "businessName": "K'Rico",
       "category": "Bebidas",
       "name": "Malta",
-      "shortDescription": "Se vende por unidad.",
-      "longDescription": "Se vende por unidad.",
+      "shortDescription": "",
+      "longDescription": "",
       "image": "🛍️",
-      "price": 1,
+      "price": 0.86,
       "stockStatus": "disponible"
     },
     {
@@ -19073,6 +18949,18 @@
       "longDescription": "Bebidas",
       "image": "🛍️",
       "price": 1.08,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjm8um00ee3ouhrslakgni",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
+      "category": "Bebidas",
+      "name": "Malta",
+      "shortDescription": "Se vende por unidad.",
+      "longDescription": "Se vende por unidad.",
+      "image": "🛍️",
+      "price": 1,
       "stockStatus": "disponible"
     },
     {
@@ -19127,9 +19015,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjlg11009h3ouhl5b05l17",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
+      "id": "cmufjm7t500eb3ouha764buc0",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
       "category": "Bebidas",
       "name": "Malta Guajira 1.5 L",
       "shortDescription": "Se vende por unidad.",
@@ -19139,9 +19027,9 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjm7t500eb3ouha764buc0",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
+      "id": "cmufjlg11009h3ouhl5b05l17",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
       "category": "Bebidas",
       "name": "Malta Guajira 1.5 L",
       "shortDescription": "Se vende por unidad.",
@@ -19328,7 +19216,7 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmwusikio096g23nfphe9itrk",
+      "id": "cmvcwhe6702l220m00mth8bh1",
       "businessId": "cmusfo79600jo1gpbv6ugd9gt",
       "businessName": "Carniceria el Yompy",
       "category": "Comidas",
@@ -19340,7 +19228,7 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvcwhe6702l220m00mth8bh1",
+      "id": "cmwusikio096g23nfphe9itrk",
       "businessId": "cmusfo79600jo1gpbv6ugd9gt",
       "businessName": "Carniceria el Yompy",
       "category": "Comidas",
@@ -20026,18 +19914,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc01kg90026xcuh9bmpxweh",
-      "businessId": "cmvc00xr40000xcuh2mnuls50",
-      "businessName": "Piedra y Carbón",
-      "category": "Bebidas",
-      "name": "Michelada",
-      "shortDescription": "Cervezas preparadas",
-      "longDescription": "Cervezas preparadas",
-      "image": "🛍️",
-      "price": 1.43,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufjrd3j00v03ouh27zczf8q",
       "businessId": "cmsw26idv000v1gjrf66xea8h",
       "businessName": "Las Palmitas",
@@ -20047,6 +19923,18 @@
       "longDescription": "Michelada.",
       "image": "🛍️",
       "price": 1,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc01kg90026xcuh9bmpxweh",
+      "businessId": "cmvc00xr40000xcuh2mnuls50",
+      "businessName": "Piedra y Carbón",
+      "category": "Bebidas",
+      "name": "Michelada",
+      "shortDescription": "Cervezas preparadas",
+      "longDescription": "Cervezas preparadas",
+      "image": "🛍️",
+      "price": 1.43,
       "stockStatus": "disponible"
     },
     {
@@ -21250,6 +21138,22 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmufjui0z01a23ouheystloxc",
+      "businessId": "cmsxgz5ci000b1ge092q7kzze",
+      "businessName": "La Nevada",
+      "category": "Comidas",
+      "name": "Paleticas",
+      "shortDescription": "Paleticas heladas artesanales de La Nevada, sabor chocolate. Opciones: Chocolate.",
+      "longDescription": "Paleticas heladas artesanales de La Nevada, sabor chocolate. Opciones: Chocolate.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/80/c7/80c7d03afc79592fcda0269bba8ad33985839a8df2dfc0cf5b18f51df7425e8d/card.webp?v=1798654281357",
+      "price": 0.39,
+      "options": [
+        "Chocolate"
+      ],
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmufk0a5g01kw3ouhle8pqqlt",
       "businessId": "cmt37zq5i001y1ggm1ukr5li1",
       "businessName": "Mercado DAF",
@@ -21781,18 +21685,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc08l6c00023ouhrlkhmpn7",
-      "businessId": "cmvc08kln00003ouhenv0j1ml",
-      "businessName": "Mercado Garaje Verde",
-      "category": "Comidas",
-      "name": "Papa",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.71,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc0sjia000c18uh5fun7r9d",
       "businessId": "cmvc0sfko000018uh6izascg8",
       "businessName": "Variedades en Vivanco",
@@ -21805,20 +21697,32 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmw6im2f0000s48uhmz1zm9wr",
-      "businessId": "cmw6ilpy6000048uhn59sfbie",
-      "businessName": "K'Rico",
+      "id": "cmvc08l6c00023ouhrlkhmpn7",
+      "businessId": "cmvc08kln00003ouhenv0j1ml",
+      "businessName": "Mercado Garaje Verde",
       "category": "Comidas",
-      "name": "Papas fritas",
+      "name": "Papa",
       "shortDescription": "",
       "longDescription": "",
+      "image": "🛍️",
+      "price": 0.71,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmu7qol810012dkuhdqdv5ohh",
+      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
+      "businessName": "Bar Restaurante DLM",
+      "category": "Comidas",
+      "name": "Papas fritas",
+      "shortDescription": "Entrantes · Para empezar",
+      "longDescription": "Entrantes · Para empezar",
       "image": "🛍️",
       "price": 2.86,
       "packaging": [
         {
-          "id": "cmy6o61rv026j10o57hqy0ptz",
-          "name": "Termopack y jaba",
-          "price": 0.39
+          "id": "cmy4itgqn04td0jnwib5xk1dm",
+          "name": "Termopack",
+          "price": 0.43
         }
       ],
       "stockStatus": "disponible"
@@ -21842,25 +21746,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmu7qol810012dkuhdqdv5ohh",
-      "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
-      "businessName": "Bar Restaurante DLM",
-      "category": "Comidas",
-      "name": "Papas fritas",
-      "shortDescription": "Entrantes · Para empezar",
-      "longDescription": "Entrantes · Para empezar",
-      "image": "🛍️",
-      "price": 2.86,
-      "packaging": [
-        {
-          "id": "cmy4itgqn04td0jnwib5xk1dm",
-          "name": "Termopack",
-          "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbtmpas000yfkuhnl1agi2x",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -21874,6 +21759,25 @@
         {
           "name": "Termopack",
           "price": 0.36
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmw6im2f0000s48uhmz1zm9wr",
+      "businessId": "cmw6ilpy6000048uhn59sfbie",
+      "businessName": "K'Rico",
+      "category": "Comidas",
+      "name": "Papas fritas",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 2.86,
+      "packaging": [
+        {
+          "id": "cmy6o61rv026j10o57hqy0ptz",
+          "name": "Termopack y jaba",
+          "price": 0.39
         }
       ],
       "stockStatus": "disponible"
@@ -21983,6 +21887,19 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvmnp1tn08g120oxim5vq1av",
+      "businessId": "cmvh36kp403mq20q6lefppkqs",
+      "businessName": "Mercado Fergo",
+      "category": "Comidas",
+      "name": "Papas prefritas ",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/44/ee/44eef9daca5c4642384062acfd0da3bdae2b2878bcfb3285dc2963455f1b328b/card.webp?v=1796503790010",
+      "price": 3.57,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvgs8muc021720q6ri6i2ky6",
       "businessId": "cmsw2ho5h001c1gjrm3jt1bq8",
       "businessName": "Bar Restaurante DLM",
@@ -21999,19 +21916,6 @@
           "price": 0.43
         }
       ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvmnp1tn08g120oxim5vq1av",
-      "businessId": "cmvh36kp403mq20q6lefppkqs",
-      "businessName": "Mercado Fergo",
-      "category": "Comidas",
-      "name": "Papas prefritas ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/44/ee/44eef9daca5c4642384062acfd0da3bdae2b2878bcfb3285dc2963455f1b328b/card.webp?v=1796503790010",
-      "price": 3.57,
       "stockStatus": "disponible"
     },
     {
@@ -23087,32 +22991,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmv17pmq500ba21p0f3980vfp",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Regalos",
-      "name": "Pastel 3 leches relleno de dulce leche decorado con merengue y dulce de leche ",
-      "shortDescription": "Pastel 3 leches relleno de dulce leche decorado con merengue y dulce de leche ",
-      "longDescription": "Pastel 3 leches relleno de dulce leche decorado con merengue y dulce de leche ",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/dd/9f/dd9fbcb1086bda27b5c89d86b5e5f3fe244e0dfe4664710d6eeed686aaf027f3/card.webp?v=1798294003742",
-      "price": 15,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmv17wrec00bq21p0s5w04bp6",
-      "businessId": "cmsw0nkl600041gjrkb3v2u91",
-      "businessName": "AmoRe Dulcería",
-      "category": "Regalos",
-      "name": "Pastel 3 leches relleno de Nutella decorado con merengue y Nutella ",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/4e/a9/4ea9fa9dc9423228c3538756f9c81a01102be46633525b712ea5d11d8795ec2f/card.webp?v=1798293916897",
-      "price": 15,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufk0i2e01lg3ouht28yw76h",
       "businessId": "cmt37zq5i001y1ggm1ukr5li1",
       "businessName": "Mercado DAF",
@@ -23373,18 +23251,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvtjrf2c00149guhmfniavko",
-      "businessId": "cmvtjqp8700009guhfv71x8mh",
-      "businessName": "Yoan Carlos Agro",
-      "category": "Comidas",
-      "name": "Pepino",
-      "shortDescription": "Precio por libra.",
-      "longDescription": "Precio por libra.",
-      "image": "🛍️",
-      "price": 0.36,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc0skrx000g18uhc7mp3ok2",
       "businessId": "cmvc0sfko000018uh6izascg8",
       "businessName": "Variedades en Vivanco",
@@ -23397,15 +23263,14 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjtmwu016g3ouh5crw5mvw",
-      "businessId": "cmsw1ar39000g1gjrihyzo3r1",
-      "businessName": "Agro Los Prietos",
+      "id": "cmvtjrf2c00149guhmfniavko",
+      "businessId": "cmvtjqp8700009guhfv71x8mh",
+      "businessName": "Yoan Carlos Agro",
       "category": "Comidas",
-      "name": "Pepino (por libra)",
-      "shortDescription": "Pepino fresco, precio por libra. Indica la cantidad de libras al confirmar.",
-      "longDescription": "Pepino fresco, precio por libra. Indica la cantidad de libras al confirmar.",
+      "name": "Pepino",
+      "shortDescription": "Precio por libra.",
+      "longDescription": "Precio por libra.",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/9e/6c/9e6c9e74fc6669c884f4a357ae1aab0fcc9ac336af62adbca0370a010f25fd93/card.webp?v=1793382431252",
       "price": 0.36,
       "stockStatus": "disponible"
     },
@@ -23419,6 +23284,19 @@
       "longDescription": "",
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/94/90/9490e9a4cb5770704ec115ab6c3b3c429d282bed812196c1a1ae2ab7e04b9f7a/card.webp?v=1796482769409",
+      "price": 0.36,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjtmwu016g3ouh5crw5mvw",
+      "businessId": "cmsw1ar39000g1gjrihyzo3r1",
+      "businessName": "Agro Los Prietos",
+      "category": "Comidas",
+      "name": "Pepino (por libra)",
+      "shortDescription": "Pepino fresco, precio por libra. Indica la cantidad de libras al confirmar.",
+      "longDescription": "Pepino fresco, precio por libra. Indica la cantidad de libras al confirmar.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/9e/6c/9e6c9e74fc6669c884f4a357ae1aab0fcc9ac336af62adbca0370a010f25fd93/card.webp?v=1793382431252",
       "price": 0.36,
       "stockStatus": "disponible"
     },
@@ -23924,19 +23802,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmusfwv8200k71gpbod7mm43b",
-      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
-      "businessName": "Carniceria el Yompy",
-      "category": "Comidas",
-      "name": "Picadillo MDM",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/c6/e1/c6e16edd69654d23821309d9ef62237db1d793b8785fdbba972afe3801324461/card.webp?v=1797098760201",
-      "price": 1.21,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufjphge00ml3ouhqw41ji26",
       "businessId": "cmsxgx1r5000a1ge0idapiwm1",
       "businessName": "Tu Kprichito",
@@ -23947,6 +23812,19 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/03/dd/03dd05ce1f1f869f6cc183c1895b6192d423e3fac801249d236935ea881fd711/card.webp?v=1795103167040",
       "price": 1.07,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmusfwv8200k71gpbod7mm43b",
+      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
+      "businessName": "Carniceria el Yompy",
+      "category": "Comidas",
+      "name": "Picadillo MDM",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/c6/e1/c6e16edd69654d23821309d9ef62237db1d793b8785fdbba972afe3801324461/card.webp?v=1797098760201",
+      "price": 1.21,
       "stockStatus": "disponible"
     },
     {
@@ -23963,18 +23841,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc0swia001o18uhm7d3dni6",
-      "businessId": "cmvc0sfko000018uh6izascg8",
-      "businessName": "Variedades en Vivanco",
-      "category": "Comidas",
-      "name": "Picadillo MDM",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.93,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufk0y5u01ms3ouhnqh2my64",
       "businessId": "cmt37zq5i001y1ggm1ukr5li1",
       "businessName": "Mercado DAF",
@@ -23985,6 +23851,18 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/77/05/770587218c0512d811d672f30b69139c5ec95e16d538e87bf2a282298c7a6970/card.webp?v=1796242711332",
       "price": 1.03,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc0swia001o18uhm7d3dni6",
+      "businessId": "cmvc0sfko000018uh6izascg8",
+      "businessName": "Variedades en Vivanco",
+      "category": "Comidas",
+      "name": "Picadillo MDM",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.93,
       "stockStatus": "disponible"
     },
     {
@@ -24112,18 +23990,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvtjr99h000u9guhiajlng59",
-      "businessId": "cmvtjqp8700009guhfv71x8mh",
-      "businessName": "Yoan Carlos Agro",
-      "category": "Comidas",
-      "name": "Piña",
-      "shortDescription": "Precio por unidad.",
-      "longDescription": "Precio por unidad.",
-      "image": "🛍️",
-      "price": 0.64,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc0snwd000s18uhue0e7k6r",
       "businessId": "cmvc0sfko000018uh6izascg8",
       "businessName": "Variedades en Vivanco",
@@ -24133,6 +23999,18 @@
       "longDescription": "Precio por unidad.",
       "image": "🛍️",
       "price": 0.57,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvtjr99h000u9guhiajlng59",
+      "businessId": "cmvtjqp8700009guhfv71x8mh",
+      "businessName": "Yoan Carlos Agro",
+      "category": "Comidas",
+      "name": "Piña",
+      "shortDescription": "Precio por unidad.",
+      "longDescription": "Precio por unidad.",
+      "image": "🛍️",
+      "price": 0.64,
       "stockStatus": "disponible"
     },
     {
@@ -24460,24 +24338,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbtnacb001qfkuh2e825f3a",
-      "businessId": "cmvbtlyt80000fkuhqfpj426m",
-      "businessName": "Martinica",
-      "category": "Comidas",
-      "name": "Pizza de aceitunas",
-      "shortDescription": "Pizzas y Pastas",
-      "longDescription": "Pizzas y Pastas",
-      "image": "🛍️",
-      "price": 4.86,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.36
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmw6in76u004i48uh0142azi3",
       "businessId": "cmw6ilpy6000048uhn59sfbie",
       "businessName": "K'Rico",
@@ -24497,20 +24357,19 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmw6in7qk004k48uhk6y6u9v9",
-      "businessId": "cmw6ilpy6000048uhn59sfbie",
-      "businessName": "K'Rico",
+      "id": "cmvbtnacb001qfkuh2e825f3a",
+      "businessId": "cmvbtlyt80000fkuhqfpj426m",
+      "businessName": "Martinica",
       "category": "Comidas",
-      "name": "Pizza de atún",
-      "shortDescription": "",
-      "longDescription": "",
+      "name": "Pizza de aceitunas",
+      "shortDescription": "Pizzas y Pastas",
+      "longDescription": "Pizzas y Pastas",
       "image": "🛍️",
-      "price": 4,
+      "price": 4.86,
       "packaging": [
         {
-          "id": "cmy6o61r9026i10o56e7au5n9",
-          "name": "Caja",
-          "price": 0.29
+          "name": "Termopack",
+          "price": 0.36
         }
       ],
       "stockStatus": "disponible"
@@ -24529,6 +24388,25 @@
         {
           "name": "Termopack",
           "price": 0.36
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmw6in7qk004k48uhk6y6u9v9",
+      "businessId": "cmw6ilpy6000048uhn59sfbie",
+      "businessName": "K'Rico",
+      "category": "Comidas",
+      "name": "Pizza de atún",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 4,
+      "packaging": [
+        {
+          "id": "cmy6o61r9026i10o56e7au5n9",
+          "name": "Caja",
+          "price": 0.29
         }
       ],
       "stockStatus": "disponible"
@@ -24674,19 +24552,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc03ygr0008vguhjp2ffk44",
-      "businessId": "cmvc03t4b0000vguhlr5rn22i",
-      "businessName": "Pizzería Los Jimaguas",
-      "category": "Comidas",
-      "name": "Pizza de chorizo",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/55/38/55388cccb902a0d858fdb6608f922be34954b0efc332c5dba5b89fce017c7ac1/card.webp?v=1792779208446",
-      "price": 0.49,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbtn518001mfkuh6dzvdtpk",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -24705,6 +24570,31 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmwdqymmo0gpd1zqvfu434cad",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
+      "category": "Comidas",
+      "name": "Pizza de chorizo",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 1.49,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc03ygr0008vguhjp2ffk44",
+      "businessId": "cmvc03t4b0000vguhlr5rn22i",
+      "businessName": "Pizzería Los Jimaguas",
+      "category": "Comidas",
+      "name": "Pizza de chorizo",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/55/38/55388cccb902a0d858fdb6608f922be34954b0efc332c5dba5b89fce017c7ac1/card.webp?v=1792779208446",
+      "price": 0.49,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvc01chh001cxcuhckwh7yu5",
       "businessId": "cmvc00xr40000xcuh2mnuls50",
       "businessName": "Piedra y Carbón",
@@ -24720,18 +24610,6 @@
           "price": 0.14
         }
       ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmwdqymmo0gpd1zqvfu434cad",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
-      "category": "Comidas",
-      "name": "Pizza de chorizo",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 1.49,
       "stockStatus": "disponible"
     },
     {
@@ -25010,8 +24888,8 @@
       "shortDescription": "La clásica de jamón en su versión más generosa. Más de 1 kg de pizza con masa tierna, salsa de la casa, queso y jamón en cada porción. Una mesa entera satisfecha.",
       "longDescription": "La clásica de jamón en su versión más generosa. Más de 1 kg de pizza con masa tierna, salsa de la casa, queso y jamón en cada porción. Una mesa entera satisfecha.",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/fb/b2/fbb2652f36dde64908ec33f9cd90ec686fabbac460cab7623f7d3e07c8888e11/card.webp?v=1797702666088",
-      "price": 4.29,
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/fb/b2/fbb2652f36dde64908ec33f9cd90ec686fabbac460cab7623f7d3e07c8888e11/card.webp?v=1798569370442",
+      "price": 4.5,
       "stockStatus": "disponible"
     },
     {
@@ -25277,6 +25155,19 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvc03tmj0002vguhrrhxpmvp",
+      "businessId": "cmvc03t4b0000vguhlr5rn22i",
+      "businessName": "Pizzería Los Jimaguas",
+      "category": "Comidas",
+      "name": "Pizza de queso",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/a4/82/a482a184b3233c2eeb4eb980796f0ee0d8dc7c932dc6e9a8a393096fea6f22ee/card.webp?v=1797694139749",
+      "price": 0.57,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvc019710014xcuhf8z7dbfw",
       "businessId": "cmvc00xr40000xcuh2mnuls50",
       "businessName": "Piedra y Carbón",
@@ -25295,19 +25186,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc03tmj0002vguhrrhxpmvp",
-      "businessId": "cmvc03t4b0000vguhlr5rn22i",
-      "businessName": "Pizzería Los Jimaguas",
-      "category": "Comidas",
-      "name": "Pizza de queso",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/a4/82/a482a184b3233c2eeb4eb980796f0ee0d8dc7c932dc6e9a8a393096fea6f22ee/card.webp?v=1797694139749",
-      "price": 0.57,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbtn1qo001gfkuhwxv3bynz",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -25323,6 +25201,18 @@
           "price": 0.36
         }
       ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufk21yp01ph3ouhodlixry7",
+      "businessId": "cmtloxd8d000y1gksrxoq23wp",
+      "businessName": "4 Esquinas",
+      "category": "Comidas",
+      "name": "Pizza de Queso",
+      "shortDescription": "Pizza de queso.",
+      "longDescription": "Pizza de queso.",
+      "image": "🛍️",
+      "price": 0.79,
       "stockStatus": "disponible"
     },
     {
@@ -25349,18 +25239,6 @@
           "price": 0.14
         }
       ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufk21yp01ph3ouhodlixry7",
-      "businessId": "cmtloxd8d000y1gksrxoq23wp",
-      "businessName": "4 Esquinas",
-      "category": "Comidas",
-      "name": "Pizza de Queso",
-      "shortDescription": "Pizza de queso.",
-      "longDescription": "Pizza de queso.",
-      "image": "🛍️",
-      "price": 0.79,
       "stockStatus": "disponible"
     },
     {
@@ -25401,18 +25279,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvb1s8ix00qk1zperip6sfss",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
-      "category": "Comidas",
-      "name": "Pizza de Queso Gouda",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 1.36,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmupx1ga101f0d0uh2mzype2m",
       "businessId": "cmtloxd8d000y1gksrxoq23wp",
       "businessName": "4 Esquinas",
@@ -25422,6 +25288,18 @@
       "longDescription": "Pizza de queso gouda.",
       "image": "🛍️",
       "price": 1.14,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvb1s8ix00qk1zperip6sfss",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
+      "category": "Comidas",
+      "name": "Pizza de Queso Gouda",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 1.36,
       "stockStatus": "disponible"
     },
     {
@@ -25609,24 +25487,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbtn8j4001ofkuhm08y6yt1",
-      "businessId": "cmvbtlyt80000fkuhqfpj426m",
-      "businessName": "Martinica",
-      "category": "Comidas",
-      "name": "Pizza hawaiana",
-      "shortDescription": "Pizzas y Pastas",
-      "longDescription": "Pizzas y Pastas",
-      "image": "🛍️",
-      "price": 4.86,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.36
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc01d0i001excuheyf48ynk",
       "businessId": "cmvc00xr40000xcuh2mnuls50",
       "businessName": "Piedra y Carbón",
@@ -25640,6 +25500,24 @@
         {
           "name": "Empaque de pizza",
           "price": 0.14
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvbtn8j4001ofkuhm08y6yt1",
+      "businessId": "cmvbtlyt80000fkuhqfpj426m",
+      "businessName": "Martinica",
+      "category": "Comidas",
+      "name": "Pizza hawaiana",
+      "shortDescription": "Pizzas y Pastas",
+      "longDescription": "Pizzas y Pastas",
+      "image": "🛍️",
+      "price": 4.86,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.36
         }
       ],
       "stockStatus": "disponible"
@@ -27526,18 +27404,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjm75z00ea3ouhogzlkpjg",
-      "businessId": "cmsw1frzv000h1gjre7l07ygd",
-      "businessName": "La Marina",
-      "category": "Bebidas",
-      "name": "Ref. Limón",
-      "shortDescription": "Se vende por unidad.",
-      "longDescription": "Se vende por unidad.",
-      "image": "🛍️",
-      "price": 0.93,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufjlfnt009e3ouhxoh0owij",
       "businessId": "cmsw1hb6g000i1gjrzo23cub7",
       "businessName": "Los Macus",
@@ -27550,11 +27416,11 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjm5c200e73ouhus6au92n",
+      "id": "cmufjm75z00ea3ouhogzlkpjg",
       "businessId": "cmsw1frzv000h1gjre7l07ygd",
       "businessName": "La Marina",
       "category": "Bebidas",
-      "name": "Ref. Naranja",
+      "name": "Ref. Limón",
       "shortDescription": "Se vende por unidad.",
       "longDescription": "Se vende por unidad.",
       "image": "🛍️",
@@ -27571,6 +27437,18 @@
       "longDescription": "Se vende por unidad.",
       "image": "🛍️",
       "price": 0.86,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjm5c200e73ouhus6au92n",
+      "businessId": "cmsw1frzv000h1gjre7l07ygd",
+      "businessName": "La Marina",
+      "category": "Bebidas",
+      "name": "Ref. Naranja",
+      "shortDescription": "Se vende por unidad.",
+      "longDescription": "Se vende por unidad.",
+      "image": "🛍️",
+      "price": 0.93,
       "stockStatus": "disponible"
     },
     {
@@ -27660,6 +27538,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvgy9mmz02oe20q6mxuuelx5",
+      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
+      "businessName": "Los Macus",
+      "category": "Bebidas",
+      "name": "Refresco de cola",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.93,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmxs67z6h06uc1in2nq4na1d3",
       "businessId": "cmxs3tyll06ez1in28auh1wxz",
       "businessName": "Restaurante La Húngara ",
@@ -27689,18 +27579,6 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/c7/0b/c70b02b5e33d348168d0d057cb16d8b69903fd93c91860c618649417e7e34626/card.webp?v=1792779227798",
       "price": 0.79,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvgy9mmz02oe20q6mxuuelx5",
-      "businessId": "cmsw1hb6g000i1gjrzo23cub7",
-      "businessName": "Los Macus",
-      "category": "Bebidas",
-      "name": "Refresco de cola",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.93,
       "stockStatus": "disponible"
     },
     {
@@ -28714,24 +28592,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc021g3003wxcuhc4e75n6o",
-      "businessId": "cmvc00xr40000xcuh2mnuls50",
-      "businessName": "Piedra y Carbón",
-      "category": "Comidas",
-      "name": "Ropa vieja",
-      "shortDescription": "Res",
-      "longDescription": "Res",
-      "image": "🛍️",
-      "price": 6.14,
-      "packaging": [
-        {
-          "name": "Contenedor",
-          "price": 0.43
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvbtoi0q003ufkuhzw0rfsp9",
       "businessId": "cmvbtlyt80000fkuhqfpj426m",
       "businessName": "Martinica",
@@ -28745,6 +28605,24 @@
         {
           "name": "Termopack",
           "price": 0.36
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc021g3003wxcuhc4e75n6o",
+      "businessId": "cmvc00xr40000xcuh2mnuls50",
+      "businessName": "Piedra y Carbón",
+      "category": "Comidas",
+      "name": "Ropa vieja",
+      "shortDescription": "Res",
+      "longDescription": "Res",
+      "image": "🛍️",
+      "price": 6.14,
+      "packaging": [
+        {
+          "name": "Contenedor",
+          "price": 0.43
         }
       ],
       "stockStatus": "disponible"
@@ -28764,6 +28642,25 @@
           "id": "cmy6o61rv026j10o57hqy0ptz",
           "name": "Termopack y jaba",
           "price": 0.39
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjr6p800t63ouh40sk34rq",
+      "businessId": "cmsw26idv000v1gjrf66xea8h",
+      "businessName": "Las Palmitas",
+      "category": "Comidas",
+      "name": "Ropa Vieja",
+      "shortDescription": "Ropa vieja de res.",
+      "longDescription": "Ropa vieja de res.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/18/f4/18f43cbfff9ffdcea5e1011a32e37cc5485a85e9984437c6755458d969945b30/card.webp?v=1793587872588",
+      "price": 5,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.29
         }
       ],
       "stockStatus": "disponible"
@@ -28806,25 +28703,6 @@
         {
           "name": "Aporreado",
           "price": 0.46
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjr6p800t63ouh40sk34rq",
-      "businessId": "cmsw26idv000v1gjrf66xea8h",
-      "businessName": "Las Palmitas",
-      "category": "Comidas",
-      "name": "Ropa Vieja",
-      "shortDescription": "Ropa vieja de res.",
-      "longDescription": "Ropa vieja de res.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/18/f4/18f43cbfff9ffdcea5e1011a32e37cc5485a85e9984437c6755458d969945b30/card.webp?v=1793587872588",
-      "price": 5,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.29
         }
       ],
       "stockStatus": "disponible"
@@ -28995,6 +28873,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmwusx92w09a323nfi5i9gggb",
+      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
+      "businessName": "Carniceria el Yompy",
+      "category": "Comidas",
+      "name": "Sal",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.43,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmvc08r9a000o3ouhy36q2ltr",
       "businessId": "cmvc08kln00003ouhenv0j1ml",
       "businessName": "Mercado Garaje Verde",
@@ -29016,18 +28906,6 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 0.26,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmwusx92w09a323nfi5i9gggb",
-      "businessId": "cmusfo79600jo1gpbv6ugd9gt",
-      "businessName": "Carniceria el Yompy",
-      "category": "Comidas",
-      "name": "Sal",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.43,
       "stockStatus": "disponible"
     },
     {
@@ -29379,19 +29257,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvmzovld0a1820oxxon7ldfz",
-      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
-      "businessName": "Mercado DAF",
-      "category": "Comidas",
-      "name": "Salsa china",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/2e/b6/2eb6a889e8901301a65368597038b7c60395ba3677d0684a1640b1357cba9a03/card.webp?v=1797216418440",
-      "price": 3.86,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc0suat001i18uhmzbcs32l",
       "businessId": "cmvc0sfko000018uh6izascg8",
       "businessName": "Variedades en Vivanco",
@@ -29404,16 +29269,16 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmwjgkuik0xm81zqvpwzblvf3",
-      "businessId": "cmsw0l3f600031gjrewm3turo",
-      "businessName": "El Mercadito",
+      "id": "cmvmzovld0a1820oxxon7ldfz",
+      "businessId": "cmt37zq5i001y1ggm1ukr5li1",
+      "businessName": "Mercado DAF",
       "category": "Comidas",
-      "name": "Salsa china ",
+      "name": "Salsa china",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/45/bb/45bbcaf4dd84bcb458348e3229cbdbb5deaba9e02189c18d16234e3a209fdba8/card.webp?v=1794845518678",
-      "price": 1.71,
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/2e/b6/2eb6a889e8901301a65368597038b7c60395ba3677d0684a1640b1357cba9a03/card.webp?v=1797216418440",
+      "price": 3.86,
       "stockStatus": "disponible"
     },
     {
@@ -29612,18 +29477,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufjrb9d00um3ouhv9sxa61d",
-      "businessId": "cmsw26idv000v1gjrf66xea8h",
-      "businessName": "Las Palmitas",
-      "category": "Bebidas",
-      "name": "Sangría",
-      "shortDescription": "Sangría.",
-      "longDescription": "Sangría.",
-      "image": "🛍️",
-      "price": 2.07,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc01nrj002ixcuh3v4ldlvp",
       "businessId": "cmvc00xr40000xcuh2mnuls50",
       "businessName": "Piedra y Carbón",
@@ -29633,6 +29486,18 @@
       "longDescription": "Cócteles",
       "image": "🛍️",
       "price": 1.93,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjrb9d00um3ouhv9sxa61d",
+      "businessId": "cmsw26idv000v1gjrf66xea8h",
+      "businessName": "Las Palmitas",
+      "category": "Bebidas",
+      "name": "Sangría",
+      "shortDescription": "Sangría.",
+      "longDescription": "Sangría.",
+      "image": "🛍️",
+      "price": 2.07,
       "stockStatus": "disponible"
     },
     {
@@ -30630,6 +30495,18 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 1.71,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmurfjswh004f1gpbj678vjek",
+      "businessId": "cmsw0l3f600031gjrewm3turo",
+      "businessName": "El Mercadito",
+      "category": "Comidas",
+      "name": "Spam ( tubo)",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 2.29,
       "stockStatus": "disponible"
     },
     {
@@ -31746,18 +31623,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmxajghe90008yguhot5gy6re",
-      "businessId": "cmvlcuvw6056h20ox3spju6j2",
-      "businessName": "Agro Los PAD",
-      "category": "Comidas",
-      "name": "Tomate (por libra)",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.86,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmufju2bc017w3ouhvjjps8go",
       "businessId": "cmsw1ar39000g1gjrihyzo3r1",
       "businessName": "Agro Los Prietos",
@@ -31768,6 +31633,18 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/ea/21/ea21fbdac55795cb165f43f65f18e72fd5982f0c671a66d085e69847761796fb/card.webp?v=1797437066443",
       "price": 0.57,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmxajghe90008yguhot5gy6re",
+      "businessId": "cmvlcuvw6056h20ox3spju6j2",
+      "businessName": "Agro Los PAD",
+      "category": "Comidas",
+      "name": "Tomate (por libra)",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.86,
       "stockStatus": "disponible"
     },
     {
@@ -32464,24 +32341,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvbtoj19003wfkuh83xer5iq",
-      "businessId": "cmvbtlyt80000fkuhqfpj426m",
-      "businessName": "Martinica",
-      "category": "Comidas",
-      "name": "Vaca frita",
-      "shortDescription": "Res",
-      "longDescription": "Res",
-      "image": "🛍️",
-      "price": 5.71,
-      "packaging": [
-        {
-          "name": "Termopack",
-          "price": 0.36
-        }
-      ],
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmvc02230003yxcuh8ovf8b4k",
       "businessId": "cmvc00xr40000xcuh2mnuls50",
       "businessName": "Piedra y Carbón",
@@ -32514,6 +32373,24 @@
           "id": "cmy6o61rv026j10o57hqy0ptz",
           "name": "Termopack y jaba",
           "price": 0.39
+        }
+      ],
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvbtoj19003wfkuh83xer5iq",
+      "businessId": "cmvbtlyt80000fkuhqfpj426m",
+      "businessName": "Martinica",
+      "category": "Comidas",
+      "name": "Vaca frita",
+      "shortDescription": "Res",
+      "longDescription": "Res",
+      "image": "🛍️",
+      "price": 5.71,
+      "packaging": [
+        {
+          "name": "Termopack",
+          "price": 0.36
         }
       ],
       "stockStatus": "disponible"
@@ -32957,28 +32834,28 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvo4ezrw011g1zkr5l956173",
-      "businessId": "cmvlcuvw6056h20ox3spju6j2",
-      "businessName": "Agro Los PAD",
-      "category": "Comidas",
-      "name": "Vinagre",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/8c/a5/8ca5754b47a9de41d5d39a882ed92a40c0961eac23eea4f8f5a4bc3bd8087c25/card.webp?v=1792950482613",
-      "price": 0.64,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjlv3400c83ouhi3lqgbjp",
-      "businessId": "cmsw0l3f600031gjrewm3turo",
-      "businessName": "El Mercadito",
+      "id": "cmufka4xf027c3ouhg855dbt7",
+      "businessId": "cmubpwjqg00021gg4qerd7p0k",
+      "businessName": "Los Barca - Mercado",
       "category": "Comidas",
       "name": "Vinagre",
       "shortDescription": "Vinagre, se vende por unidad.",
       "longDescription": "Vinagre, se vende por unidad.",
       "image": "🛍️",
-      "price": 0.64,
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/6b/cc/6bccf5803f0d8ca2f41a8539d304243a3a0f6a6ee8a94053a6355dc039f97223/card.webp?v=1792778516120",
+      "price": 0.36,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvc08zmz001i3ouhygzm2pwc",
+      "businessId": "cmvc08kln00003ouhenv0j1ml",
+      "businessName": "Mercado Garaje Verde",
+      "category": "Comidas",
+      "name": "Vinagre",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.57,
       "stockStatus": "disponible"
     },
     {
@@ -32991,6 +32868,19 @@
       "longDescription": "",
       "image": "🛍️",
       "price": 0.57,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmvo4ezrw011g1zkr5l956173",
+      "businessId": "cmvlcuvw6056h20ox3spju6j2",
+      "businessName": "Agro Los PAD",
+      "category": "Comidas",
+      "name": "Vinagre",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/8c/a5/8ca5754b47a9de41d5d39a882ed92a40c0961eac23eea4f8f5a4bc3bd8087c25/card.webp?v=1792950482613",
+      "price": 0.64,
       "stockStatus": "disponible"
     },
     {
@@ -33018,28 +32908,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufka4xf027c3ouhg855dbt7",
-      "businessId": "cmubpwjqg00021gg4qerd7p0k",
-      "businessName": "Los Barca - Mercado",
+      "id": "cmufjlv3400c83ouhi3lqgbjp",
+      "businessId": "cmsw0l3f600031gjrewm3turo",
+      "businessName": "El Mercadito",
       "category": "Comidas",
       "name": "Vinagre",
       "shortDescription": "Vinagre, se vende por unidad.",
       "longDescription": "Vinagre, se vende por unidad.",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/6b/cc/6bccf5803f0d8ca2f41a8539d304243a3a0f6a6ee8a94053a6355dc039f97223/card.webp?v=1792778516120",
-      "price": 0.36,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvc08zmz001i3ouhygzm2pwc",
-      "businessId": "cmvc08kln00003ouhenv0j1ml",
-      "businessName": "Mercado Garaje Verde",
-      "category": "Comidas",
-      "name": "Vinagre",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.57,
+      "price": 0.64,
       "stockStatus": "disponible"
     },
     {
@@ -33197,15 +33074,16 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmvc0stsn001g18uhvfsdbftd",
-      "businessId": "cmvc0sfko000018uh6izascg8",
-      "businessName": "Variedades en Vivanco",
+      "id": "cmusgx5s4004er0uhuaw16m4l",
+      "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
+      "businessName": "Charcutería Luis",
       "category": "Comidas",
       "name": "Vino seco",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "price": 0.57,
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/28/35/28356333e72c72e7d38572c6ce899aaee8ea1e8b5cc78d12ee967ebe564df8fb/card.webp?v=1792778694713",
+      "price": 0.5,
       "stockStatus": "disponible"
     },
     {
@@ -33233,28 +33111,15 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmusgx5s4004er0uhuaw16m4l",
-      "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
-      "businessName": "Charcutería Luis",
+      "id": "cmvc0stsn001g18uhvfsdbftd",
+      "businessId": "cmvc0sfko000018uh6izascg8",
+      "businessName": "Variedades en Vivanco",
       "category": "Comidas",
       "name": "Vino seco",
       "shortDescription": "",
       "longDescription": "",
       "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/28/35/28356333e72c72e7d38572c6ce899aaee8ea1e8b5cc78d12ee967ebe564df8fb/card.webp?v=1792778694713",
-      "price": 0.5,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmufjlvcy00ca3ouhxomtond3",
-      "businessId": "cmsw0l3f600031gjrewm3turo",
-      "businessName": "El Mercadito",
-      "category": "Comidas",
-      "name": "Vino Seco",
-      "shortDescription": "Vino seco, se vende por unidad.",
-      "longDescription": "Vino seco, se vende por unidad.",
-      "image": "🛍️",
-      "price": 0.64,
+      "price": 0.57,
       "stockStatus": "disponible"
     },
     {
@@ -33267,6 +33132,18 @@
       "longDescription": "",
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/0d/25/0d25cc9b06fdf5a974e837e6fce01409f0e5ce8c5678386eec4b4f630e68aebb/card.webp?v=1792947600309",
+      "price": 0.64,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufjlvcy00ca3ouhxomtond3",
+      "businessId": "cmsw0l3f600031gjrewm3turo",
+      "businessName": "El Mercadito",
+      "category": "Comidas",
+      "name": "Vino Seco",
+      "shortDescription": "Vino seco, se vende por unidad.",
+      "longDescription": "Vino seco, se vende por unidad.",
+      "image": "🛍️",
       "price": 0.64,
       "stockStatus": "disponible"
     },
@@ -33574,19 +33451,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmufkacps02813ouhhb25pib4",
-      "businessId": "cmubpwjqg00021gg4qerd7p0k",
-      "businessName": "Los Barca - Mercado",
-      "category": "Bebidas",
-      "name": "Whisky Black & White",
-      "shortDescription": "Whisky Black & White, se vende por unidad.",
-      "longDescription": "Whisky Black & White, se vende por unidad.",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/6c/ea/6ceaf2e2d3382ed6c98e243c6b9e1c3932c48bf10cc3faa767c9bc36249a85d9/card.webp?v=1797018893481",
-      "price": 21.43,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmw3ong1d04541zrt2155g8oy",
       "businessId": "cmutys3wj017i20oq7y2ddbjc",
       "businessName": "Doña Fela",
@@ -33597,6 +33461,19 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/96/e3/96e33bfb47efe86cbea3732781349ee08d0262db6cdd1d629f8c9ace6ddaff85/card.webp?v=1793891448050",
       "price": 16.43,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmufkacps02813ouhhb25pib4",
+      "businessId": "cmubpwjqg00021gg4qerd7p0k",
+      "businessName": "Los Barca - Mercado",
+      "category": "Bebidas",
+      "name": "Whisky Black & White",
+      "shortDescription": "Whisky Black & White, se vende por unidad.",
+      "longDescription": "Whisky Black & White, se vende por unidad.",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/6c/ea/6ceaf2e2d3382ed6c98e243c6b9e1c3932c48bf10cc3faa767c9bc36249a85d9/card.webp?v=1797018893481",
+      "price": 21.43,
       "stockStatus": "disponible"
     },
     {
@@ -33748,19 +33625,6 @@
       "stockStatus": "disponible"
     },
     {
-      "id": "cmxgfm6vy02s321nr85kody88",
-      "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
-      "businessName": "Charcutería Luis",
-      "category": "Bebidas",
-      "name": "Wuisky",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/e6/fc/e6fc556c7e9b1a28af13f7b9ef7cb4c6b4bcd180fc157c20f6880118f27e7d60/card.webp?v=1796839115614",
-      "price": 6.14,
-      "stockStatus": "disponible"
-    },
-    {
       "id": "cmxgfluqe02rl21nryhr46nvy",
       "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
       "businessName": "Charcutería Luis",
@@ -33771,6 +33635,19 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/4d/5e/4d5e76e05f3f11daeb7d5f8820c2c8e2b394cb7fa22b0ed8ac5ebd13d90df61f/card.webp?v=1796839099862",
       "price": 2.86,
+      "stockStatus": "disponible"
+    },
+    {
+      "id": "cmxgfm6vy02s321nr85kody88",
+      "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
+      "businessName": "Charcutería Luis",
+      "category": "Bebidas",
+      "name": "Wuisky",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/e6/fc/e6fc556c7e9b1a28af13f7b9ef7cb4c6b4bcd180fc157c20f6880118f27e7d60/card.webp?v=1796839115614",
+      "price": 6.14,
       "stockStatus": "disponible"
     },
     {
@@ -34072,6 +33949,18 @@
       "stockStatus": "disponible"
     },
     {
+      "id": "cmvc090dc001k3ouhs9bcywuv",
+      "businessId": "cmvc08kln00003ouhenv0j1ml",
+      "businessName": "Mercado Garaje Verde",
+      "category": "Comidas",
+      "name": "Zumo de naranja",
+      "shortDescription": "",
+      "longDescription": "",
+      "image": "🛍️",
+      "price": 0.57,
+      "stockStatus": "disponible"
+    },
+    {
       "id": "cmusgxbf2004kr0uhsd2vgwq0",
       "businessId": "cmusgsjzo0000r0uhoa8lqcs5",
       "businessName": "Charcutería Luis",
@@ -34082,18 +33971,6 @@
       "image": "🛍️",
       "photo": "https://igdbicnqjbenpetdmuhv.supabase.co/storage/v1/object/public/images/9c/ea/9cead9415ec329720b236d5b57e5048b3e1b941041f516350f8e6304cf1de989/card.webp?v=1792778704363",
       "price": 0.5,
-      "stockStatus": "disponible"
-    },
-    {
-      "id": "cmvc090dc001k3ouhs9bcywuv",
-      "businessId": "cmvc08kln00003ouhenv0j1ml",
-      "businessName": "Mercado Garaje Verde",
-      "category": "Comidas",
-      "name": "Zumo de naranja",
-      "shortDescription": "",
-      "longDescription": "",
-      "image": "🛍️",
-      "price": 0.57,
       "stockStatus": "disponible"
     },
     {
